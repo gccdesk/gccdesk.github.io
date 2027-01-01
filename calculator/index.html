@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free GCC Tax, VAT, Customs &amp; Entry Calculators | GCC Desk</title>
+<meta name="description" content="Free calculators for six Gulf markets: VAT and corporate tax estimator, CIF customs duty estimator and a 5-question entry readiness check. Official rates with a 1 January 2027 reference date. No signup, no data collected.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B1437">
+<link rel="canonical" href="https://gccdesk.github.io/calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GCC Desk">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free GCC Tax, VAT, Customs &amp; Entry Calculators | GCC Desk">
+<meta property="og:description" content="VAT and corporate tax, CIF customs duty and an entry readiness quick check for six Gulf markets. Official rates, reference date 1 January 2027, no signup.">
+<meta property="og:url" content="https://gccdesk.github.io/calculator/">
+<meta property="og:image" content="https://public-files.gumroad.com/i3x3w9dqiiizms4q7d24ydxl1qec">
+<meta property="og:image:alt" content="GCC Desk storefront banner">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free GCC Tax, VAT, Customs &amp; Entry Calculators | GCC Desk">
+<meta name="twitter:description" content="VAT and corporate tax, CIF customs duty and an entry readiness quick check for six Gulf markets. Official rates, reference date 1 January 2027.">
+<meta name="twitter:image" content="https://public-files.gumroad.com/i3x3w9dqiiizms4q7d24ydxl1qec">
+<link rel="icon" type="image/png" href="../assets/gcc-desk-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://gccdesk.github.io/calculator/#app",
+      "name": "GCC Desk Free GCC Tax, VAT and Customs Calculators",
+      "url": "https://gccdesk.github.io/calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "provider": {"@type": "Organization", "name": "GCC Desk", "url": "https://gccdesk.github.io/"},
+      "description": "Free estimators for six Gulf markets: VAT and corporate tax, CIF customs duty and import VAT, and a five-question entry readiness check that recommends GCC Desk guides."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "GCC Desk", "item": "https://gccdesk.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Calculator", "item": "https://gccdesk.github.io/calculator/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#0B1437;
+  --ink-soft:#1E2A4A;
+  --slate:#3F4C6B;
+  --muted:#64748B;
+  --navy:#0B1437;
+  --navy-2:#132B75;
+  --cobalt:#1D5BD6;
+  --cobalt-dark:#1749AE;
+  --canvas:#F3F6FD;
+  --tint:#F5F8FF;
+  --line:#E4EBF7;
+  --shadow:0 10px 34px rgba(15,23,42,.07);
+  --shadow-sm:0 4px 16px rgba(15,23,42,.06);
+  --font-display:'Plus Jakarta Sans','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI','Malgun Gothic',sans-serif;
+}
+[data-cat="compliance-tax"]{--c1:#1D5BD6;--c2:#F59E0B;--g1:#1D5BD6;--g2:#4338CA;--tint1:#E8F0FE;--tint2:#FEF3DF;--c1-ink:#1749AE;}
+[data-cat="trade-docs"]{--c1:#059669;--c2:#0EA5E9;--g1:#059669;--g2:#0369A1;--tint1:#E3F6EF;--tint2:#E1F4FD;--c1-ink:#047857;}
+[data-cat="market-entry"]{--c1:#4F46E5;--c2:#7C3AED;--g1:#4F46E5;--g2:#5B21B6;--tint1:#EBEAFF;--tint2:#F1E8FE;--c1-ink:#4338CA;}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:#FFFFFF;
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%}
+button{font-family:inherit}
+a{color:inherit}
+[hidden]{display:none !important}
+:focus-visible{outline:3px solid rgba(29,91,214,.45);outline-offset:2px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- Header ---------- */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:box-shadow .25s ease}
+.site-head.is-scrolled{box-shadow:0 10px 30px rgba(11,20,55,.10)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:40px;height:40px;border-radius:11px;box-shadow:0 6px 16px rgba(29,91,214,.25);display:block}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:var(--font-display);font-weight:800;font-size:18px;letter-spacing:-.02em}
+.brand-sub{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.nav{display:flex;gap:30px}
+.nav a{font-size:14px;font-weight:600;color:var(--slate);text-decoration:none;transition:color .2s ease}
+.nav a:hover{color:var(--cobalt)}
+.nav a[aria-current="page"]{color:var(--cobalt);font-weight:700}
+.head-cta{font-size:13px;font-weight:700;color:#FFFFFF;background:linear-gradient(120deg,#1D5BD6,#4F46E5);padding:10px 15px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 20px rgba(29,91,214,.28);transition:transform .18s ease,box-shadow .18s ease}
+.head-cta:hover{transform:translateY(-1px);box-shadow:0 12px 24px rgba(29,91,214,.36)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:700;cursor:pointer;text-decoration:none;border:0;transition:transform .18s ease,background .18s ease,box-shadow .18s ease,color .18s ease,filter .18s ease;white-space:nowrap;padding:11px 16px;border-radius:12px;font-size:14px;line-height:1.2}
+.btn-primary{background:linear-gradient(120deg,#1D5BD6,#1749AE);color:#FFFFFF;box-shadow:0 10px 22px rgba(29,91,214,.28)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-grad{background:linear-gradient(120deg,#1D5BD6,#4338CA);color:#FFFFFF;box-shadow:0 10px 22px rgba(29,91,214,.28)}
+.btn-grad:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-soft{background:#E8F0FE;color:#1749AE}
+.btn-soft:hover{filter:brightness(.97);transform:translateY(-1px)}
+.btn-lg{padding:15px 26px;border-radius:14px;font-size:15.5px}
+.btn-sm{padding:10px 13px;font-size:13px;border-radius:11px}
+.btn-amber{background:linear-gradient(120deg,#FFC53D,#FF8A1F);color:#1A1205;box-shadow:0 14px 34px rgba(255,146,31,.42)}
+.btn-amber:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(255,146,31,.52);filter:brightness(1.04)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#FFFFFF;padding:44px 0 124px;
+  background:
+    radial-gradient(560px 440px at 86% 26%, rgba(251,146,60,.34), transparent 64%),
+    radial-gradient(500px 400px at 98% 90%, rgba(34,211,238,.30), transparent 62%),
+    radial-gradient(520px 400px at 58% 0%, rgba(124,58,237,.36), transparent 62%),
+    radial-gradient(420px 340px at 10% 100%, rgba(225,29,72,.20), transparent 65%),
+    linear-gradient(128deg,#0B1437 0%,#132B75 48%,#1D5BD6 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px);
+  background-size:28px 28px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.9) 62%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.9) 62%,#000 100%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:44px;align-items:center}
+.hero-copy{min-width:0}
+.urgency-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(90deg,#FFB020,#FF7A1A);color:#1A1205;
+  font-family:var(--font-display);font-size:11px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;
+  padding:9px 15px;border-radius:999px;white-space:nowrap;
+  box-shadow:0 8px 26px rgba(255,138,26,.38), 0 0 0 4px rgba(255,176,32,.16);
+}
+.pill-dot{width:7px;height:7px;border-radius:50%;background:#1A1205;opacity:.75}
+.hero h1{
+  font-family:var(--font-display);font-size:clamp(38px,4.4vw,56px);line-height:1.03;font-weight:800;
+  letter-spacing:-.04em;color:#FFFFFF;margin:18px 0 14px;
+}
+.accent-grad{
+  background:linear-gradient(90deg,#FDE047 0%,#FBBF24 38%,#67E8F9 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+}
+.hero-sub{font-size:17px;line-height:1.55;color:#CBD9F8;margin:0 0 18px;max-width:560px}
+.trust-strip{list-style:none;display:grid;grid-template-columns:repeat(2,max-content);gap:8px 22px;margin:0 0 22px;padding:0;font-size:13.5px;font-weight:600;color:#E6EEFF}
+.trust-strip li{display:flex;align-items:center;gap:7px}
+.trust-strip svg{width:15px;height:15px;color:#5EEAD4;flex:0 0 auto}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-note{margin:16px 0 0;font-size:12px;line-height:1.5;color:#A9BFE9;max-width:560px}
+
+/* Rate board */
+.rate-board{background:#FFFFFF;color:var(--ink);border-radius:22px;padding:16px 18px 14px;box-shadow:0 30px 70px rgba(3,9,32,.5), 0 0 0 6px rgba(255,255,255,.08);min-width:0}
+.rb-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.rb-live{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#B45309;background:#FEF3DF;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.rb-dot{width:6px;height:6px;border-radius:50%;background:#F59E0B;box-shadow:0 0 0 3px rgba(245,158,11,.22)}
+.rb-date{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.rb-row{display:grid;grid-template-columns:1.4fr .8fr .8fr;align-items:center;padding:8px 8px;border-radius:10px;font-size:13.5px}
+.rb-head{font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:2px;padding-bottom:4px}
+#rateBoardRows .rb-row:nth-child(odd){background:#F7F9FE}
+.rb-name{font-weight:700;color:var(--ink)}
+.rb-vat{font-family:var(--font-display);font-weight:800;color:#1749AE}
+.rb-cit{font-family:var(--font-display);font-weight:800;color:#047857}
+.rb-note{margin:10px 0 0;font-size:11.5px;line-height:1.5;color:var(--muted)}
+
+/* ---------- Calculator shell ---------- */
+.calc-wrap{position:relative;z-index:6;margin-top:-84px}
+.calc-shell{position:relative;background:#FFFFFF;border-radius:24px;box-shadow:0 28px 70px rgba(11,20,55,.16), 0 2px 8px rgba(11,20,55,.05);overflow:hidden}
+.calc-shell::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#1D5BD6 0%,#22D3EE 26%,#4F46E5 50%,#E11D48 74%,#F59E0B 100%);z-index:3}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 10px 10px;background:linear-gradient(180deg,#EEF3FC 0%,#E9F0FB 100%);border-bottom:1px solid var(--line)}
+.tab{display:flex;align-items:center;gap:12px;text-align:left;border:0;background:transparent;border-radius:14px;padding:11px 13px;cursor:pointer;transition:background .2s ease,box-shadow .2s ease;min-width:0}
+.tab:hover{background:rgba(255,255,255,.75)}
+.tab.is-active{background:#FFFFFF;box-shadow:0 8px 22px rgba(11,20,55,.12)}
+.tab-no{flex:0 0 auto;width:36px;height:36px;border-radius:11px;background:#FFFFFF;color:#1749AE;box-shadow:0 1px 4px rgba(11,20,55,.10);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:12.5px;letter-spacing:.02em}
+.tab.is-active .tab-no{background:linear-gradient(135deg,var(--g1,#1D5BD6),var(--g2,#4F46E5));color:#FFFFFF;box-shadow:0 6px 14px rgba(29,91,214,.28)}
+.tab-text{min-width:0;display:flex;flex-direction:column}
+.tab-title{font-family:var(--font-display);font-weight:800;font-size:14.5px;letter-spacing:-.015em;color:var(--ink);line-height:1.2}
+.tab-sub{font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.panel{padding:24px 28px 30px}
+.panel-head h2{font-family:var(--font-display);font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:8px 0 8px;color:var(--ink)}
+.panel-head p{margin:0;font-size:14.5px;line-height:1.55;color:var(--slate);max-width:780px}
+.eyebrow{display:inline-block;font-family:var(--font-display);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c1-ink,var(--cobalt))}
+
+/* Market picker */
+.pick{margin-top:18px}
+.pick-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.step-no{width:24px;height:24px;border-radius:8px;background:#E8F0FE;color:#1749AE;font-family:var(--font-display);font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.pick-title{font-family:var(--font-display);font-weight:800;font-size:15px;letter-spacing:-.01em}
+.pick-meta{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.country-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:10px}
+.country-btn{border:1.5px solid var(--line);background:#FFFFFF;border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;transition:border-color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease;min-width:0}
+.country-btn:hover{border-color:#B9CCF3;background:#F7FAFF;transform:translateY(-1px)}
+.country-btn.is-active{border-color:transparent;background:linear-gradient(135deg,#0B1437,#1D5BD6);color:#FFFFFF;box-shadow:0 10px 22px rgba(29,91,214,.28)}
+.cb-name{display:block;font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:-.01em;line-height:1.2}
+.cb-meta{display:block;font-size:11px;font-weight:600;color:var(--muted);margin-top:3px;white-space:nowrap}
+.country-btn.is-active .cb-meta{color:#CFE0FF}
+
+/* Calculator block */
+.calc-block{margin-top:18px;border-radius:20px;padding:18px 18px 16px;background:linear-gradient(180deg,#F7FAFF 0%,#F1F6FD 100%);border:1px solid #E7EEF9}
+.block-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.block-tag{display:inline-flex;font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c1-ink,#1749AE);background:var(--tint1,#E8F0FE);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.block-head h3{font-family:var(--font-display);font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0;color:var(--ink);line-height:1.2}
+.rate-pill{margin-left:auto;font-size:12px;font-weight:800;color:var(--c1-ink,#1749AE);background:#FFFFFF;border:1px solid #E1E9F6;padding:6px 11px;border-radius:999px;white-space:nowrap}
+.calc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:16px;margin-top:14px;align-items:stretch}
+.inputs{background:#FFFFFF;border-radius:16px;padding:16px 16px 14px;border:1px solid #E9EFFA;min-width:0}
+.field{display:block;margin-bottom:13px}
+.field:last-child{margin-bottom:0}
+.field-name{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13px;font-weight:700;color:var(--ink-soft);margin-bottom:6px}
+.field-name em{font-style:normal;font-weight:600;color:var(--muted);font-size:11.5px}
+.input-wrap{display:flex;align-items:center;background:#F7F9FE;border:1.5px solid #DCE5F5;border-radius:12px;padding:0 12px;transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
+.input-wrap:focus-within{border-color:var(--c1,#1D5BD6);box-shadow:0 0 0 4px rgba(29,91,214,.12);background:#FFFFFF}
+.input-wrap .cur{font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.04em;padding-right:8px;white-space:nowrap}
+.input-wrap input{flex:1;min-width:0;width:100%;border:0;background:transparent;outline:none;font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--ink);padding:10px 0;letter-spacing:-.01em;text-align:right}
+input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+input[type=number]{-moz-appearance:textfield;appearance:textfield}
+.field-help{display:block;margin-top:6px;font-size:11.5px;line-height:1.5;color:var(--muted)}
+.check-field{display:flex;align-items:flex-start;gap:9px;margin-top:4px;padding:10px 12px;border-radius:12px;background:#F7F9FE;border:1.5px solid #DCE5F5;cursor:pointer;font-size:13px;font-weight:700;color:var(--ink-soft);line-height:1.4}
+.check-field input{flex:0 0 auto;width:18px;height:18px;margin:1px 0 0;accent-color:#1D5BD6}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip-btn{border:1px solid #DCE5F5;background:#FFFFFF;color:var(--slate);font-size:12px;font-weight:700;padding:7px 10px;border-radius:999px;cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;white-space:nowrap}
+.chip-btn:hover{border-color:#A9C1F5;color:var(--ink);transform:translateY(-1px)}
+.chip-btn.is-active{background:linear-gradient(120deg,var(--g1,#1D5BD6),var(--g2,#0369A1));border-color:transparent;color:#FFFFFF;box-shadow:0 6px 14px rgba(11,20,55,.18)}
+
+/* Result panel */
+.result{position:relative;overflow:hidden;border-radius:16px;padding:18px 18px 16px;color:#FFFFFF;background:radial-gradient(360px 220px at 100% 0%, rgba(34,211,238,.28), transparent 65%), linear-gradient(135deg,#0B1437 0%,#132B75 100%);display:flex;flex-direction:column;min-width:0}
+.result-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.result-label{font-family:var(--font-display);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#A9C1F5}
+.result-badge{font-size:11px;font-weight:800;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.14);color:#FFFFFF}
+.result-big{font-family:var(--font-display);font-size:clamp(26px,3.1vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:8px 0 2px;background:linear-gradient(90deg,#FDE047 0%,#FBBF24 40%,#67E8F9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;overflow-wrap:anywhere}
+.result-status{margin:6px 0 0;font-size:12px;line-height:1.45;color:#FDE68A}
+.result-rows{margin:12px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:7px}
+.rrow{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 12px;font-size:13px;line-height:1.4;margin:0}
+.rrow dt{color:#C7D7F5;font-weight:600}
+.rrow dd{margin:0;font-weight:700;color:#FFFFFF;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rrow.is-strong dt{color:#FFFFFF;font-weight:700}
+.rrow.is-strong dd{font-family:var(--font-display);font-size:15px;font-weight:800}
+.rrow.is-text{display:block}
+.rrow.is-text dt{color:#FFFFFF;font-weight:700;margin-bottom:2px}
+.rrow.is-text dd{text-align:left;font-weight:500;font-size:12px;color:#C7D7F5;line-height:1.5}
+.block-note{margin:12px 2px 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+
+/* Rules cards */
+.rules-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.rules-card{background:#FFFFFF;border:1px solid #E7EEF9;border-radius:16px;padding:16px 18px 14px;min-width:0;display:flex;flex-direction:column}
+.rules-card.rules-wide{margin-top:16px}
+.rules-card h4{font-family:var(--font-display);font-size:15px;font-weight:800;letter-spacing:-.01em;margin:0 0 9px;color:var(--ink)}
+.rules-card ul{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:7px}
+.rules-card li{position:relative;padding-left:16px;font-size:13px;line-height:1.5;color:var(--slate)}
+.rules-card li::before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;border-radius:50%;background:var(--c1,#1D5BD6)}
+.rules-card .auth{margin:auto 0 0;padding-top:10px;border-top:1px dashed #E1E9F6;font-size:12px;font-weight:600;color:var(--muted)}
+.rules-card .auth a{color:var(--c1-ink,#1749AE);font-weight:800;text-decoration:none}
+.rules-card .auth a:hover{text-decoration:underline}
+
+/* Quick check */
+.qlist{list-style:none;display:flex;flex-direction:column;gap:10px;margin:18px 0 0;padding:0}
+.qlist li{margin:0;padding:0;min-width:0}
+.qcard{border:1px solid #E4EBF7;background:#F9FBFF;border-radius:16px;padding:14px 16px 14px;min-width:0;margin:0}
+.q-row{display:flex;gap:10px;align-items:flex-start}
+.q-no{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#4F46E5,#7C3AED);color:#FFFFFF;font-family:var(--font-display);font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.q-text{margin:1px 0 0;font-family:var(--font-display);font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35;color:var(--ink)}
+.q-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;max-width:460px}
+.q-opt{position:relative;display:block;cursor:pointer;min-width:0}
+.q-opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.q-opt span{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:12px;border:1.5px solid #DCE5F5;background:#FFFFFF;font-size:13.5px;font-weight:700;color:var(--ink-soft);transition:background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
+.q-opt:hover span{border-color:#A9C1F5}
+.q-opt input:focus-visible + span{outline:3px solid rgba(29,91,214,.45);outline-offset:2px}
+.q-opt input:checked + span{background:linear-gradient(120deg,#1D5BD6,#4F46E5);border-color:transparent;color:#FFFFFF;box-shadow:0 8px 18px rgba(29,91,214,.25)}
+.q-opt input[value="maybe"]:checked + span{background:linear-gradient(120deg,#FFC53D,#FF8A1F);color:#1A1205;box-shadow:0 8px 18px rgba(255,146,31,.25)}
+.q-opt input[value="no"]:checked + span{background:#0B1437;color:#FFFFFF;box-shadow:0 8px 18px rgba(11,20,55,.22)}
+.qc-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+.qc-progress{font-size:13px;font-weight:700;color:var(--slate)}
+.qc-result{margin-top:14px;border-top:1px dashed #DCE5F5;padding-top:16px}
+.qc-wait{margin:0;font-size:13.5px;font-weight:600;color:var(--muted)}
+.rec-head h3{font-family:var(--font-display);font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;color:var(--ink)}
+.rec-head p{margin:0;font-size:13.5px;line-height:1.5;color:var(--slate)}
+.rec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.rec-grid:empty{display:none}
+.rec-card{position:relative;background:#FFFFFF;border-radius:18px;padding:17px 14px 14px;box-shadow:0 14px 34px rgba(11,20,55,.10);border:1px solid #E7EEF9;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.rec-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--c1,#1D5BD6),var(--c2,#F59E0B))}
+.rec-top{display:flex;gap:12px;align-items:flex-start}
+.rec-cover{flex:0 0 auto;width:78px;height:78px;border-radius:12px;object-fit:cover;box-shadow:0 8px 18px rgba(15,23,42,.14);background:#E8F0FE}
+.rec-id{min-width:0}
+.rec-eyebrow{display:block;font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c1-ink,#1749AE)}
+.rec-title{font-family:var(--font-display);font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.22;margin:4px 0 5px;color:var(--ink)}
+.rec-why{margin:0;font-size:12px;font-weight:600;color:var(--slate);line-height:1.5}
+.rec-why span{display:inline-block;font-family:var(--font-display);font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c1-ink);background:var(--tint1);padding:3px 7px;border-radius:6px;margin-right:5px}
+.rec-desc{font-size:13.5px;line-height:1.5;color:var(--slate);margin:10px 0 12px}
+.rec-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rec-price{font-family:var(--font-display);font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.rec-price small{font-family:var(--font-body);font-size:11px;font-weight:600;color:var(--muted);letter-spacing:0}
+.qc-fine{margin:14px 0 0;font-size:12px;line-height:1.5;color:var(--muted)}
+
+/* ---------- Method ---------- */
+.method{padding:80px 0 86px;background:linear-gradient(135deg,#EEF4FF 0%,#F5F1FF 48%,#FFF6E8 100%);position:relative;overflow:hidden}
+.method::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.16),transparent 68%);pointer-events:none}
+.method .wrap{position:relative;z-index:1}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.sec-title{font-family:var(--font-display);font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.08;color:var(--ink);margin:10px 0 0}
+.grad-ink{background:linear-gradient(90deg,#1D5BD6,#7C3AED 55%,#E11D48);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.sec-note{font-size:15px;color:var(--slate);line-height:1.5;max-width:380px;margin:0}
+.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.method-card{background:#FFFFFF;border-radius:20px;padding:22px 22px 20px;box-shadow:0 14px 36px rgba(11,20,55,.08);position:relative;overflow:hidden;min-width:0}
+.method-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--mc1),var(--mc2))}
+.mc-cobalt{--mc1:#1D5BD6;--mc2:#0EA5E9}
+.mc-emerald{--mc1:#059669;--mc2:#0EA5E9}
+.mc-indigo{--mc1:#4F46E5;--mc2:#7C3AED}
+.method-ico{width:46px;height:46px;border-radius:13px;color:#FFFFFF;display:flex;align-items:center;justify-content:center;margin-bottom:12px;background:linear-gradient(135deg,var(--mc1),var(--mc2));box-shadow:0 10px 22px rgba(11,20,55,.16)}
+.method-ico svg{width:22px;height:22px}
+.method-card h3{font-family:var(--font-display);font-size:17px;font-weight:800;letter-spacing:-.015em;margin:0 0 6px;color:var(--ink)}
+.method-card p{margin:0;font-size:13.5px;line-height:1.55;color:var(--slate)}
+.auth-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.auth-card{display:flex;flex-direction:column;gap:2px;background:#FFFFFF;border-radius:14px;padding:12px 14px;box-shadow:var(--shadow-sm);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;min-width:0}
+.auth-card:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(11,20,55,.12)}
+.auth-country{font-family:var(--font-display);font-size:14.5px;font-weight:800;color:var(--ink)}
+.auth-name{font-size:12px;font-weight:600;color:var(--cobalt)}
+.method-legal{margin-top:18px;background:#FFFFFF;border-radius:16px;padding:16px 18px;box-shadow:var(--shadow-sm)}
+.method-legal p{margin:0;font-size:12.5px;line-height:1.6;color:var(--slate)}
+.method-legal strong{color:var(--ink)}
+
+/* ---------- Footer ---------- */
+.site-foot{position:relative;overflow:hidden;padding:56px 0 34px;color:#FFFFFF;background:radial-gradient(560px 320px at 88% 0%,rgba(29,91,214,.45),transparent 70%),radial-gradient(420px 300px at 8% 100%,rgba(225,29,72,.22),transparent 70%),linear-gradient(135deg,#0B1437 0%,#132B75 100%)}
+.site-foot::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#1D5BD6 0%,#22D3EE 30%,#F59E0B 65%,#E11D48 100%)}
+.site-foot .brand{color:#FFFFFF}
+.site-foot .brand-sub{color:rgba(255,255,255,.6)}
+.foot-grid{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-bottom:26px}
+.foot-tag{font-size:14px;color:#C7D7F5;margin:12px 0 0}
+.foot-nav{display:flex;gap:26px;flex-wrap:wrap}
+.foot-nav a{font-size:14px;font-weight:600;color:#C7D7F5;text-decoration:none}
+.foot-nav a:hover{color:#FFFFFF}
+.foot-legal{background:rgba(255,255,255,.07);border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot-legal p{margin:0;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.74);max-width:760px}
+.foot-copy{white-space:nowrap;font-weight:600;color:rgba(255,255,255,.62)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .rate-board{display:none}
+  .country-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .method-grid{grid-template-columns:1fr}
+  .auth-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .tabs{grid-template-columns:1fr;gap:6px}
+  .calc-grid{grid-template-columns:1fr}
+  .rules-grid{grid-template-columns:1fr}
+  .rec-grid{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:8px}
+  .sec-note{max-width:none}
+}
+@media (max-width:680px){
+  .wrap{padding:0 18px}
+  .head-in{height:60px}
+  .nav{display:none}
+  .brand-mark{width:36px;height:36px}
+  .brand-name{font-size:16.5px}
+  .brand-sub{font-size:8.5px}
+  .head-cta{padding:8px 12px;font-size:12px}
+  .hero{padding:22px 0 102px}
+  .urgency-pill{font-size:10px;letter-spacing:.06em;padding:8px 12px;gap:6px}
+  .hero h1{font-size:clamp(32px,9.6vw,44px);margin:12px 0 10px}
+  .hero-sub{font-size:15.5px;margin-bottom:14px}
+  .trust-strip{font-size:12.5px;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;margin-bottom:14px}
+  .hero-actions{flex-direction:column;align-items:stretch;gap:6px}
+  .hero-actions .btn-lg{width:100%;padding:13px 20px}
+  .hero-actions .btn-ghost{width:auto;align-self:center;background:transparent;box-shadow:none;padding:4px 8px;font-size:14px;color:#CFE0FF;text-decoration:underline;text-underline-offset:3px}
+  .hero-note{font-size:11.5px;margin-top:12px}
+  .calc-wrap{margin-top:-72px}
+  .calc-shell{border-radius:20px}
+  .tabs{padding:12px 8px 8px;gap:5px}
+  .tab{padding:9px 10px;gap:10px}
+  .tab-no{width:32px;height:32px;font-size:11.5px;border-radius:10px}
+  .tab-title{font-size:13.5px}
+  .tab-sub{font-size:10.5px}
+  .panel{padding:18px 14px 22px}
+  .panel-head h2{font-size:24px}
+  .panel-head p{font-size:13.5px}
+  .pick-meta{margin-left:0;width:100%;padding-left:33px}
+  .country-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .country-btn{padding:9px 10px}
+  .cb-name{font-size:13.5px}
+  .cb-meta{font-size:10.5px}
+  .calc-block{padding:14px 12px 12px;border-radius:18px}
+  .block-head h3{font-size:18px}
+  .rate-pill{margin-left:0}
+  .inputs{padding:14px 12px 12px}
+  .result{padding:16px 14px 14px}
+  .qcard{padding:13px 12px}
+  .q-text{font-size:14.5px}
+  .q-opts{max-width:none}
+  .rec-card{padding:16px 12px 12px}
+  .rec-cover{width:68px;height:68px}
+  .rec-title{font-size:16px}
+  .method{padding:56px 0 62px}
+  .method-card{padding:18px 18px 16px}
+  .auth-grid{grid-template-columns:1fr}
+  .site-foot{padding:44px 0 28px}
+  .foot-grid{flex-direction:column}
+  .foot-nav{gap:16px 22px}
+  .foot-legal{flex-direction:column;gap:8px}
+  .foot-copy{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head" id="top">
+  <div class="wrap head-in">
+    <a class="brand" href="../" aria-label="GCC Desk home">
+      <img class="brand-mark" src="../assets/gcc-desk-mark.png" alt="GCC Desk mark" width="40" height="40">
+      <span class="brand-text"><span class="brand-name">GCC Desk</span><span class="brand-sub">Practical Series</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">Editions</a>
+      <a href="./" aria-current="page">Free Calculator</a>
+      <a href="../#why">Why GCC Desk</a>
+    </nav>
+    <a class="head-cta" href="https://gccdesk.gumroad.com" target="_blank" rel="noopener">Visit store <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="urgency-pill"><span class="pill-dot" aria-hidden="true"></span>Free tool · Reference date Jan 1, 2027</span>
+        <h1 id="heroTitle">Three <span class="accent-grad">free calculators</span> for the Gulf.</h1>
+        <p class="hero-sub">VAT and corporate tax, CIF customs duty and a five-question entry check for Saudi Arabia, the UAE, Qatar, Oman, Bahrain and Kuwait. Official rates, no signup, nothing stored.</p>
+        <ul class="trust-strip" aria-label="Tool facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>6 Gulf markets</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>3 free tools</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No signup</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No data collected</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-amber btn-lg" href="#calculator">Open the calculators <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost btn-lg" href="../#products">Browse the 15 editions <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note">For informational estimation only; does not constitute tax, legal, or compliance advice.</p>
+      </div>
+
+      <aside class="rate-board" aria-label="Standard rates at a glance">
+        <div class="rb-top">
+          <span class="rb-live"><span class="rb-dot" aria-hidden="true"></span>Rates at a glance</span>
+          <span class="rb-date">Reference date 1 Jan 2027</span>
+        </div>
+        <div class="rb-row rb-head" aria-hidden="true"><span>Market</span><span>VAT</span><span>CIT</span></div>
+        <div id="rateBoardRows"></div>
+        <p class="rb-note">Standard rates only. Qatar and Kuwait have no VAT. Bahrain's draft 10% CIT law awaits Royal ratification.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================== CALCULATOR SHELL ===================== -->
+  <section class="calc-wrap" id="calculator" aria-label="GCC Desk free calculators">
+    <div class="wrap">
+      <div class="calc-shell">
+
+        <div class="tabs" role="tablist" aria-label="Choose a calculator">
+          <button class="tab is-active" id="tab-tax" type="button" role="tab" aria-selected="true" aria-controls="panel-tax" tabindex="0" data-cat="compliance-tax">
+            <span class="tab-no">01</span>
+            <span class="tab-text"><span class="tab-title">VAT &amp; Corporate Tax Estimator</span><span class="tab-sub">Rate, band and estimate</span></span>
+          </button>
+          <button class="tab" id="tab-customs" type="button" role="tab" aria-selected="false" aria-controls="panel-customs" tabindex="-1" data-cat="trade-docs">
+            <span class="tab-no">02</span>
+            <span class="tab-text"><span class="tab-title">Customs Duty Estimator (CIF)</span><span class="tab-sub">Duty and import VAT</span></span>
+          </button>
+          <button class="tab" id="tab-check" type="button" role="tab" aria-selected="false" aria-controls="panel-check" tabindex="-1" data-cat="market-entry">
+            <span class="tab-no">03</span>
+            <span class="tab-text"><span class="tab-title">Entry Readiness Quick Check</span><span class="tab-sub">5 questions, guide picks</span></span>
+          </button>
+        </div>
+
+        <!-- ========== PANEL 1: TAX ========== -->
+        <section class="panel" id="panel-tax" role="tabpanel" aria-labelledby="tab-tax">
+          <div class="panel-head">
+            <span class="eyebrow" data-cat="compliance-tax">Tool 01 · Tax</span>
+            <h2>VAT &amp; Corporate Tax Estimator</h2>
+            <p>Choose a market, then enter your own figures. The estimate uses the standard VAT rate and the corporate tax rule for that market, including the ownership share and small business options where they apply.</p>
+          </div>
+
+          <div class="pick">
+            <div class="pick-head"><span class="step-no" aria-hidden="true">1</span><span class="pick-title">Choose the market</span><span class="pick-meta" id="taxPickMeta">Saudi Arabia · SAR</span></div>
+            <div class="country-row" id="taxCountries" role="group" aria-label="Choose a market for the tax estimator"></div>
+          </div>
+
+          <!-- VAT block -->
+          <div class="calc-block" data-cat="compliance-tax">
+            <div class="block-head">
+              <span class="block-tag">VAT</span>
+              <h3>Value added tax on sales</h3>
+              <span class="rate-pill" id="vatRatePill">15% standard</span>
+            </div>
+            <div class="calc-grid">
+              <div class="inputs">
+                <label class="field" for="vatSales">
+                  <span class="field-name">Taxable sales, excluding VAT</span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="vatSales" type="number" inputmode="decimal" min="0" step="any" value="100000" autocomplete="off"></span>
+                </label>
+                <label class="field" for="vatInput" id="vatInputField">
+                  <span class="field-name">VAT paid on purchases (input VAT) <em>optional</em></span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="vatInput" type="number" inputmode="decimal" min="0" step="any" value="0" autocomplete="off"></span>
+                  <span class="field-help">For a VAT-registered business. Leave at 0 to see output VAT only.</span>
+                </label>
+              </div>
+              <div class="result" aria-live="polite">
+                <div class="result-top"><span class="result-label">Estimated VAT payable</span><span class="result-badge" id="vatBadge">15% VAT</span></div>
+                <div class="result-big" id="vatBig">SAR 15,000.00</div>
+                <dl class="result-rows" id="vatRows"></dl>
+              </div>
+            </div>
+            <p class="block-note" id="vatNotice" hidden></p>
+          </div>
+
+          <!-- Corporate tax block -->
+          <div class="calc-block" data-cat="compliance-tax">
+            <div class="block-head">
+              <span class="block-tag">Corporate tax</span>
+              <h3>Corporate income tax on annual profit</h3>
+              <span class="rate-pill" id="ctRatePill">20% on the non-Saudi share</span>
+            </div>
+            <div class="calc-grid">
+              <div class="inputs">
+                <label class="field" for="ctProfit">
+                  <span class="field-name">Annual taxable profit</span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="ctProfit" type="number" inputmode="decimal" min="0" step="any" value="1000000" autocomplete="off"></span>
+                </label>
+                <label class="field" for="ctShare" id="ctShareField">
+                  <span class="field-name" id="ctShareLabel">Non-Saudi ownership share (%)</span>
+                  <span class="input-wrap"><span class="cur">%</span><input id="ctShare" type="number" inputmode="decimal" min="0" max="100" step="any" value="100" autocomplete="off"></span>
+                  <span class="field-help" id="ctShareHelp">CIT applies to the non-Saudi share of profit. The Saudi and GCC share pays zakat.</span>
+                </label>
+                <label class="check-field" for="ctOpt" id="ctOptField" hidden>
+                  <input id="ctOpt" type="checkbox">
+                  <span id="ctOptLabel">Small Business Relief applies</span>
+                </label>
+              </div>
+              <div class="result" aria-live="polite">
+                <div class="result-top"><span class="result-label">Estimated corporate tax</span><span class="result-badge" id="ctBadge">20% on the non-Saudi share</span></div>
+                <div class="result-big" id="ctBig">SAR 200,000.00</div>
+                <p class="result-status" id="ctStatus" hidden></p>
+                <dl class="result-rows" id="ctRows"></dl>
+              </div>
+            </div>
+            <p class="block-note">Applies the standard rules and the share you enter. Special regimes such as free zones, RHQ, SEZ, DMTT and withholding tax are listed below.</p>
+          </div>
+
+          <div class="rules-grid">
+            <div class="rules-card" data-cat="compliance-tax">
+              <h4>VAT rules: <span id="vatCountryName">Saudi Arabia</span></h4>
+              <ul id="vatRules"></ul>
+              <p class="auth">Authority: <a id="taxAuthLink" href="https://zatca.gov.sa" target="_blank" rel="noopener">ZATCA</a> · checked 30 to 31 December 2026</p>
+            </div>
+            <div class="rules-card" data-cat="compliance-tax">
+              <h4>Corporate tax rules: <span id="ctCountryName">Saudi Arabia</span></h4>
+              <ul id="ctRules"></ul>
+              <p class="auth">Reference date 1 January 2027. Confirm with the authority before you file.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== PANEL 2: CUSTOMS ========== -->
+        <section class="panel" id="panel-customs" role="tabpanel" aria-labelledby="tab-customs" hidden>
+          <div class="panel-head">
+            <span class="eyebrow" data-cat="trade-docs">Tool 02 · Customs</span>
+            <h2>Customs Duty Estimator (CIF)</h2>
+            <p>Enter the goods value, freight and insurance, and the duty rate for your tariff line. The estimate adds customs duty and the import VAT charged on CIF plus duty plus excise.</p>
+          </div>
+
+          <div class="pick">
+            <div class="pick-head"><span class="step-no" aria-hidden="true">1</span><span class="pick-title">Choose the market</span><span class="pick-meta" id="cusPickMeta">Saudi Arabia · SAR</span></div>
+            <div class="country-row" id="customsCountries" role="group" aria-label="Choose a market for the customs estimator"></div>
+          </div>
+
+          <div class="calc-block" data-cat="trade-docs">
+            <div class="block-head">
+              <span class="block-tag">CIF</span>
+              <h3>Duty and import VAT</h3>
+              <span class="rate-pill" id="cusRatePill">Duty 5% · Import VAT 15%</span>
+            </div>
+            <div class="calc-grid">
+              <div class="inputs">
+                <label class="field" for="cusGoods">
+                  <span class="field-name">Goods value on the invoice</span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="cusGoods" type="number" inputmode="decimal" min="0" step="any" value="50000" autocomplete="off"></span>
+                </label>
+                <label class="field" for="cusFreight">
+                  <span class="field-name">Freight and insurance <em>optional</em></span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="cusFreight" type="number" inputmode="decimal" min="0" step="any" value="5000" autocomplete="off"></span>
+                  <span class="field-help">CIF is goods value plus freight plus insurance. Leave at 0 if you already hold a CIF figure and enter it as the goods value.</span>
+                </label>
+                <div class="field">
+                  <label class="field-name" for="dutyRate">Duty rate (%)</label>
+                  <span class="input-wrap"><span class="cur">%</span><input id="dutyRate" type="number" inputmode="decimal" min="0" step="any" value="5" autocomplete="off"></span>
+                  <div class="chips" id="dutyChips" role="group" aria-label="Duty rate presets"></div>
+                  <span class="field-help">Presets are starting points from the tariff. The rate depends on the 12-digit tariff line for your goods.</span>
+                </div>
+                <label class="field" for="cusExcise">
+                  <span class="field-name">Excise payable <em>optional</em></span>
+                  <span class="input-wrap"><span class="cur js-cur">SAR</span><input id="cusExcise" type="number" inputmode="decimal" min="0" step="any" value="0" autocomplete="off"></span>
+                  <span class="field-help">Excise is not a simple CIF percentage. Enter an amount already estimated from the excise schedule, or leave at 0.</span>
+                </label>
+              </div>
+              <div class="result" aria-live="polite">
+                <div class="result-top"><span class="result-label">Total landed cost</span><span class="result-badge" id="cusBadge">Charges 21.15% of CIF</span></div>
+                <div class="result-big" id="cusBig">SAR 60,750.00</div>
+                <dl class="result-rows" id="cusRows"></dl>
+              </div>
+            </div>
+            <p class="block-note" id="cusRateNote"></p>
+          </div>
+
+          <div class="rules-card rules-wide" data-cat="trade-docs">
+            <h4>Clearance notes: <span id="cusCountryName">Saudi Arabia</span></h4>
+            <ul id="cusClearance"></ul>
+            <p class="auth">Checked against the customs authority and official single window for each market, 30 to 31 December 2026. Confirm the tariff line and fees before you ship, declare or pay.</p>
+          </div>
+        </section>
+
+        <!-- ========== PANEL 3: QUICK CHECK ========== -->
+        <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden>
+          <div class="panel-head">
+            <span class="eyebrow" data-cat="market-entry">Tool 03 · Quick check</span>
+            <h2>Entry Readiness Quick Check</h2>
+            <p>Five questions about your GCC entry. The check looks for the gaps you flag and picks the one or two GCC Desk guides that match them.</p>
+          </div>
+
+          <ol class="qlist">
+            <li>
+              <fieldset class="qcard">
+                <legend class="sr-only">Question 1: Are you still choosing where to register the company or which entry route to use?</legend>
+                <div class="q-row">
+                  <span class="q-no" aria-hidden="true">01</span>
+                  <p class="q-text" aria-hidden="true">Are you still choosing where to register the company or which entry route to use?</p>
+                </div>
+                <div class="q-opts">
+                  <label class="q-opt"><input type="radio" name="q1" value="yes"><span>Yes</span></label>
+                  <label class="q-opt"><input type="radio" name="q1" value="maybe"><span>Not sure</span></label>
+                  <label class="q-opt"><input type="radio" name="q1" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </li>
+            <li>
+              <fieldset class="qcard">
+                <legend class="sr-only">Question 2: Will you bid on government tenders or supply public sector projects?</legend>
+                <div class="q-row">
+                  <span class="q-no" aria-hidden="true">02</span>
+                  <p class="q-text" aria-hidden="true">Will you bid on government tenders or supply public sector projects?</p>
+                </div>
+                <div class="q-opts">
+                  <label class="q-opt"><input type="radio" name="q2" value="yes"><span>Yes</span></label>
+                  <label class="q-opt"><input type="radio" name="q2" value="maybe"><span>Not sure</span></label>
+                  <label class="q-opt"><input type="radio" name="q2" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </li>
+            <li>
+              <fieldset class="qcard">
+                <legend class="sr-only">Question 3: Will you hold customer or employee personal data on systems used in the GCC?</legend>
+                <div class="q-row">
+                  <span class="q-no" aria-hidden="true">03</span>
+                  <p class="q-text" aria-hidden="true">Will you hold customer or employee personal data on systems used in the GCC?</p>
+                </div>
+                <div class="q-opts">
+                  <label class="q-opt"><input type="radio" name="q3" value="yes"><span>Yes</span></label>
+                  <label class="q-opt"><input type="radio" name="q3" value="maybe"><span>Not sure</span></label>
+                  <label class="q-opt"><input type="radio" name="q3" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </li>
+            <li>
+              <fieldset class="qcard">
+                <legend class="sr-only">Question 4: Will a local partner act as your exclusive distributor, agent or franchisee?</legend>
+                <div class="q-row">
+                  <span class="q-no" aria-hidden="true">04</span>
+                  <p class="q-text" aria-hidden="true">Will a local partner act as your exclusive distributor, agent or franchisee?</p>
+                </div>
+                <div class="q-opts">
+                  <label class="q-opt"><input type="radio" name="q4" value="yes"><span>Yes</span></label>
+                  <label class="q-opt"><input type="radio" name="q4" value="maybe"><span>Not sure</span></label>
+                  <label class="q-opt"><input type="radio" name="q4" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </li>
+            <li>
+              <fieldset class="qcard">
+                <legend class="sr-only">Question 5: Will you import goods into the GCC or issue invoices to GCC business customers?</legend>
+                <div class="q-row">
+                  <span class="q-no" aria-hidden="true">05</span>
+                  <p class="q-text" aria-hidden="true">Will you import goods into the GCC or issue invoices to GCC business customers?</p>
+                </div>
+                <div class="q-opts">
+                  <label class="q-opt"><input type="radio" name="q5" value="yes"><span>Yes</span></label>
+                  <label class="q-opt"><input type="radio" name="q5" value="maybe"><span>Not sure</span></label>
+                  <label class="q-opt"><input type="radio" name="q5" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </li>
+          </ol>
+
+          <div class="qc-bar">
+            <span class="qc-progress" id="qcProgress" role="status">0 of 5 answered</span>
+            <button class="btn btn-soft btn-sm" type="button" id="qcReset">Reset answers</button>
+          </div>
+
+          <div class="qc-result" id="qcResult" aria-live="polite">
+            <p class="qc-wait" id="qcWait">Answer all five questions to see your GCC Desk guide picks.</p>
+            <div class="rec-head" id="recHead" hidden>
+              <h3 id="recTitle">Recommended for you</h3>
+              <p id="recNote"></p>
+            </div>
+            <div class="rec-grid" id="recGrid"></div>
+            <p class="qc-fine" id="qcFine" hidden>This check is a simple routing tool, not a compliance score or advice. Guide picks come only from the answers above.</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== METHOD ===================== -->
+  <section class="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" data-cat="compliance-tax">Method &amp; sources</span>
+          <h2 class="sec-title" id="methodTitle">Official rates, <span class="grad-ink">dated and cited.</span></h2>
+        </div>
+        <p class="sec-note">Every rate in these tools was checked against the authority that sets it, with a reference date of 1 January 2027.</p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-card mc-cobalt">
+          <div class="method-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3>Checked 30 to 31 December 2026</h3>
+          <p>VAT rates, corporate tax rules, customs rates and 2027 deadlines were verified against official publications for each market before the reference date.</p>
+        </div>
+        <div class="method-card mc-emerald">
+          <div class="method-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2.5Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+          <h3>Primary sources only</h3>
+          <p>The authority behind each figure is named: ZATCA, the UAE Federal Tax Authority, Qatar's GTA, Oman's Tax Authority, Bahrain's NBR, Kuwait's Ministry of Finance and each customs administration.</p>
+        </div>
+        <div class="method-card mc-indigo">
+          <div class="method-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Runs in your browser</h3>
+          <p>No signup, no email, no cookies and no server. The figures you type stay on this device and are never sent anywhere.</p>
+        </div>
+      </div>
+
+      <div class="auth-grid" aria-label="Official authorities">
+        <a class="auth-card" href="https://zatca.gov.sa" target="_blank" rel="noopener"><span class="auth-country">Saudi Arabia</span><span class="auth-name">ZATCA · zatca.gov.sa ↗</span></a>
+        <a class="auth-card" href="https://tax.gov.ae" target="_blank" rel="noopener"><span class="auth-country">United Arab Emirates</span><span class="auth-name">MoF / FTA · tax.gov.ae ↗</span></a>
+        <a class="auth-card" href="https://gta.gov.qa" target="_blank" rel="noopener"><span class="auth-country">Qatar</span><span class="auth-name">GTA · gta.gov.qa ↗</span></a>
+        <a class="auth-card" href="https://tms.taxoman.gov.om" target="_blank" rel="noopener"><span class="auth-country">Oman</span><span class="auth-name">OTA · tms.taxoman.gov.om ↗</span></a>
+        <a class="auth-card" href="https://www.nbr.gov.bh" target="_blank" rel="noopener"><span class="auth-country">Bahrain</span><span class="auth-name">NBR · nbr.gov.bh ↗</span></a>
+        <a class="auth-card" href="https://www.mof.gov.kw" target="_blank" rel="noopener"><span class="auth-country">Kuwait</span><span class="auth-name">Ministry of Finance · mof.gov.kw ↗</span></a>
+      </div>
+
+      <div class="method-legal">
+        <p><strong>For informational estimation only; does not constitute tax, legal, or compliance advice.</strong> Estimates use the standard rates and the figures you enter. Exemptions, zero-rated supplies, free zone regimes, treaty relief, excise schedules and tariff lines can change the result. Confirm with the named authority or a licensed adviser before you file, ship or pay. Rates may change after the reference date of 1 January 2027.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../" aria-label="GCC Desk home">
+          <img class="brand-mark" src="../assets/gcc-desk-mark.png" alt="GCC Desk mark" width="40" height="40">
+          <span class="brand-text"><span class="brand-name">GCC Desk</span><span class="brand-sub">Practical Series</span></span>
+        </a>
+        <p class="foot-tag">Practical, sourced editions for the six Gulf markets.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="../">GCC Desk home</a>
+        <a href="../#products">Editions</a>
+        <a href="./">Free Calculator</a>
+        <a href="https://gccdesk.gumroad.com" target="_blank" rel="noopener">Gumroad store ↗</a>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>For informational estimation only; does not constitute tax, legal, or compliance advice. Rates reflect a 1 January 2027 reference date and may change.</p>
+      <p class="foot-copy">© 2027 GCC Desk · Reference date 1 January 2027</p>
+    </div>
+  </div>
+</footer>
+
+<script src="calc-core.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.GCCCalc;
+  if (!C) { return; }
+  var ORDER = C.ORDER;
+  var state = { country: 'KSA', qc: {} };
+
+  function $(id) { return document.getElementById(id); }
+  function qsa(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) {
+    return String(s === null || s === undefined ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function money(amount, code) { return C.formatMoney(amount, C.COUNTRIES[code].currency); }
+  function row(label, value, strong) {
+    return '<div class="rrow' + (strong ? ' is-strong' : '') + '"><dt>' + esc(label) + '</dt><dd>' + esc(value) + '</dd></div>';
+  }
+  function textRow(label, text) {
+    return '<div class="rrow is-text"><dt>' + esc(label) + '</dt><dd>' + esc(text) + '</dd></div>';
+  }
+
+  /* ---------- Country chips (shared market across Tool 01 and Tool 02) ---------- */
+  function buildCountries(id, metaKey) {
+    var el = $(id);
+    if (!el) { return; }
+    el.innerHTML = ORDER.map(function (code) {
+      var c = C.COUNTRIES[code];
+      return '<button class="country-btn" type="button" data-country="' + code + '" aria-pressed="false">'
+        + '<span class="cb-name">' + esc(c.short) + '</span>'
+        + '<span class="cb-meta">' + esc(c[metaKey]) + '</span></button>';
+    }).join('');
+  }
+
+  function renderCountries() {
+    var c = C.COUNTRIES[state.country];
+    qsa('.country-btn').forEach(function (b) {
+      var on = b.getAttribute('data-country') === state.country;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    qsa('.js-cur').forEach(function (s) { s.textContent = c.currency; });
+    if ($('taxPickMeta')) { $('taxPickMeta').textContent = c.name + ' · ' + c.currency; }
+    if ($('cusPickMeta')) { $('cusPickMeta').textContent = c.name + ' · ' + c.currency; }
+  }
+
+  /* ---------- Rate board in the hero ---------- */
+  function renderRateBoard() {
+    var el = $('rateBoardRows');
+    if (!el) { return; }
+    el.innerHTML = ORDER.map(function (code) {
+      var c = C.COUNTRIES[code];
+      var vatTxt = c.vat.rate > 0 ? c.vat.rate + '%' : 'No VAT';
+      return '<div class="rb-row"><span class="rb-name">' + esc(c.short) + '</span><span class="rb-vat">' + esc(vatTxt) + '</span><span class="rb-cit">' + esc(c.cit.headline) + '</span></div>';
+    }).join('');
+  }
+
+  /* ---------- Tool 01: VAT and corporate tax ---------- */
+  function renderTax() {
+    var code = state.country;
+    var c = C.COUNTRIES[code];
+
+    /* VAT */
+    var v = C.vat(code, $('vatSales').value, $('vatInput').value);
+    $('vatRatePill').textContent = v.rate > 0 ? (v.rate + '% standard') : 'No VAT';
+    $('vatBadge').textContent = v.rate > 0 ? (v.rate + '% VAT') : '0% · no VAT';
+    $('vatBig').textContent = money(v.payable, code);
+    $('vatInputField').hidden = (v.rate === 0);
+    var vatNotice = $('vatNotice');
+    if (v.rate === 0) {
+      vatNotice.textContent = c.name + ' has not introduced VAT, so no VAT applies to this sale.';
+      vatNotice.hidden = false;
+    } else {
+      vatNotice.hidden = true;
+    }
+    var vr = '';
+    if (v.rate > 0) {
+      vr += row('Output VAT at ' + v.rate + '%', money(v.outputVat, code));
+      vr += row('Input VAT on purchases', money(v.inputVat, code));
+      vr += row('VAT payable' + (v.refund ? ' (refund position)' : ''), money(v.payable, code), true);
+      vr += row('Total including VAT', money(v.gross, code));
+    } else {
+      vr += row('VAT rate', 'Not introduced');
+      vr += row('Total including VAT', money(v.gross, code), true);
+    }
+    $('vatRows').innerHTML = vr;
+
+    /* Corporate tax */
+    var shareRelevant = !!c.cit.shareRelevant;
+    $('ctShareField').hidden = !shareRelevant;
+    if (shareRelevant) {
+      $('ctShareLabel').textContent = c.cit.shareLabel + ' (%)';
+      $('ctShareHelp').textContent = c.cit.shareHelp;
+    }
+    var hasOpt = !!c.cit.optionLabel;
+    $('ctOptField').hidden = !hasOpt;
+    if (hasOpt) { $('ctOptLabel').textContent = c.cit.optionLabel; }
+
+    var ct = C.corporateTax(code, $('ctProfit').value, {
+      foreignShare: $('ctShare').value,
+      option: hasOpt && $('ctOpt').checked
+    });
+    $('ctRatePill').textContent = ct.badge;
+    $('ctBadge').textContent = ct.badge;
+    $('ctBig').textContent = money(ct.tax, code);
+    if (ct.status) {
+      $('ctStatus').textContent = ct.status;
+      $('ctStatus').hidden = false;
+    } else {
+      $('ctStatus').textContent = '';
+      $('ctStatus').hidden = true;
+    }
+    var cr = ct.rows.map(function (r) {
+      if (typeof r.value === 'number') { return row(r.label, money(r.value, code), !!r.strong); }
+      return textRow(r.label, r.text || '');
+    }).join('');
+    cr += row('Effective rate on the profit entered', C.formatPct(ct.effectiveRate));
+    $('ctRows').innerHTML = cr;
+
+    /* Rules */
+    $('vatCountryName').textContent = c.name;
+    $('ctCountryName').textContent = c.name;
+    $('vatRules').innerHTML = c.vat.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
+    $('ctRules').innerHTML = c.cit.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
+    $('taxAuthLink').textContent = c.authorityName;
+    $('taxAuthLink').href = c.authorityUrl;
+  }
+
+  /* ---------- Tool 02: customs duty on CIF ---------- */
+  var chipsCountry = null;
+  function syncDutyChips(code, rate) {
+    var wrap = $('dutyChips');
+    if (chipsCountry !== code) {
+      chipsCountry = code;
+      wrap.innerHTML = C.COUNTRIES[code].customs.presets.map(function (p) {
+        return '<button type="button" class="chip-btn" data-rate="' + p.rate + '">' + esc(p.label) + '</button>';
+      }).join('');
+    }
+    qsa('.chip-btn', wrap).forEach(function (b) {
+      var on = Math.abs(parseFloat(b.getAttribute('data-rate')) - rate) < 1e-9;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function renderCustoms() {
+    var code = state.country;
+    var c = C.COUNTRIES[code];
+    var res = C.customs(code, $('cusGoods').value, $('cusFreight').value, $('dutyRate').value, $('cusExcise').value);
+
+    $('cusRatePill').textContent = 'Duty ' + C.formatPct(res.dutyRate) + ' · ' + (res.vatRate > 0 ? ('Import VAT ' + res.vatRate + '%') : 'No VAT');
+    $('cusBadge').textContent = 'Charges ' + C.formatPct(res.effective) + ' of CIF';
+    $('cusBig').textContent = money(res.total, code);
+
+    var cr = '';
+    cr += row('CIF value (goods + freight + insurance)', money(res.cif, code));
+    cr += row('Customs duty at ' + C.formatPct(res.dutyRate), money(res.duty, code));
+    cr += row('Excise', money(res.excise, code));
+    cr += row(res.vatRate > 0 ? ('Import VAT at ' + res.vatRate + '% on CIF + duty + excise') : 'Import VAT', res.vatRate > 0 ? money(res.importVat, code) : 'No VAT');
+    cr += row('Total landed cost', money(res.total, code), true);
+    cr += row('Charges as % of CIF', C.formatPct(res.effective));
+    $('cusRows').innerHTML = cr;
+
+    syncDutyChips(code, res.dutyRate);
+    $('cusRateNote').textContent = c.customs.rateNote;
+    $('cusCountryName').textContent = c.name;
+    $('cusClearance').innerHTML = c.customs.clearance.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
+  }
+
+  /* ---------- Tool 03: entry readiness quick check ---------- */
+  function recCard(pick) {
+    var p = C.PRODUCTS[pick.id];
+    if (!p) { return ''; }
+    var why = pick.reasons.length
+      ? '<p class="rec-why"><span>Flagged</span>' + esc(pick.reasons.join(' · ')) + '</p>'
+      : '<p class="rec-why"><span>Core</span>Baseline pick</p>';
+    return '<article class="rec-card" data-cat="' + esc(p.cat) + '">'
+      + '<div class="rec-top">'
+      + '<img class="rec-cover" src="../assets/' + esc(p.cover) + '" alt="Cover of ' + esc(p.title) + '" width="78" height="78" loading="lazy">'
+      + '<div class="rec-id"><span class="rec-eyebrow">' + esc(p.catLabel) + ' · No. ' + esc(p.no) + '</span>'
+      + '<h4 class="rec-title">' + esc(p.title) + '</h4>' + why + '</div>'
+      + '</div>'
+      + '<p class="rec-desc">' + esc(p.desc) + '</p>'
+      + '<div class="rec-foot"><span class="rec-price">$' + esc(p.price) + ' <small>USD · one-time</small></span>'
+      + '<a class="btn btn-grad btn-sm" href="' + esc(p.link) + '" target="_blank" rel="noopener">Buy on Gumroad <span aria-hidden="true">→</span></a></div>'
+      + '</article>';
+  }
+
+  function renderQuickCheck() {
+    var res = C.quickCheck(state.qc);
+    $('qcProgress').textContent = res.answered + ' of ' + res.total + ' answered';
+    var wait = $('qcWait');
+    var recHead = $('recHead');
+    var recGrid = $('recGrid');
+    var fine = $('qcFine');
+
+    if (!res.complete) {
+      wait.hidden = false;
+      wait.textContent = res.answered === 0
+        ? 'Answer all five questions to see your GCC Desk guide picks.'
+        : 'Answer all five questions to see your guide picks. ' + (res.total - res.answered) + ' left.';
+      recHead.hidden = true;
+      recGrid.innerHTML = '';
+      fine.hidden = true;
+      return;
+    }
+
+    wait.hidden = true;
+    var picks = res.picks;
+    if (res.fallback) {
+      $('recTitle').textContent = 'Start with the core two';
+      $('recNote').textContent = 'No gaps were flagged. These two cover the baseline for a first GCC entry: the entry checklist and the tax and e-invoicing rules.';
+    } else {
+      $('recTitle').textContent = picks.length === 1 ? 'Your top guide pick' : 'Your top ' + picks.length + ' guide picks';
+      $('recNote').textContent = 'Matched to the ' + res.flagged + ' item' + (res.flagged === 1 ? '' : 's') + ' you flagged in the five questions.';
+    }
+    recHead.hidden = false;
+    recGrid.innerHTML = picks.map(recCard).join('');
+    fine.hidden = false;
+  }
+
+  /* ---------- Tabs ---------- */
+  var tabs = qsa('.tab');
+  var panels = tabs.map(function (t) { return $(t.getAttribute('aria-controls')); });
+  function selectTab(idx, focus) {
+    tabs.forEach(function (t, i) {
+      var on = i === idx;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (panels[i]) { panels[i].hidden = !on; }
+    });
+    if (focus && tabs[idx]) { tabs[idx].focus(); }
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(i); });
+    t.addEventListener('keydown', function (e) {
+      var next = -1;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { next = (i + 1) % tabs.length; }
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { next = (i - 1 + tabs.length) % tabs.length; }
+      else if (e.key === 'Home') { next = 0; }
+      else if (e.key === 'End') { next = tabs.length - 1; }
+      if (next !== -1) { e.preventDefault(); selectTab(next, true); }
+    });
+  });
+
+  /* ---------- Events ---------- */
+  function setCountry(code) {
+    if (!C.COUNTRIES[code] || code === state.country) { return; }
+    state.country = code;
+    $('ctOpt').checked = false;
+    $('dutyRate').value = C.COUNTRIES[code].customs.defaultRate;
+    renderCountries();
+    renderTax();
+    renderCustoms();
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) { return; }
+    var cbtn = t.closest('.country-btn');
+    if (cbtn) { setCountry(cbtn.getAttribute('data-country')); return; }
+    var chip = t.closest('.chip-btn');
+    if (chip) {
+      $('dutyRate').value = chip.getAttribute('data-rate');
+      renderCustoms();
+      return;
+    }
+    if (t.closest('#qcReset')) {
+      state.qc = {};
+      qsa('input[type="radio"]').forEach(function (r) { r.checked = false; });
+      renderQuickCheck();
+    }
+  });
+
+  document.addEventListener('input', function (e) {
+    var id = e.target && e.target.id;
+    if (id === 'vatSales' || id === 'vatInput' || id === 'ctProfit' || id === 'ctShare') { renderTax(); }
+    else if (id === 'cusGoods' || id === 'cusFreight' || id === 'dutyRate' || id === 'cusExcise') { renderCustoms(); }
+  });
+
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (!t) { return; }
+    if (t.id === 'ctOpt') { renderTax(); return; }
+    if (t.name && /^q[1-5]$/.test(t.name) && t.checked) {
+      state.qc[t.name] = t.value;
+      renderQuickCheck();
+    }
+  });
+
+  /* ---------- Header shadow ---------- */
+  var head = document.querySelector('.site-head');
+  function onScroll() { if (head) { head.classList.toggle('is-scrolled', window.scrollY > 8); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Init ---------- */
+  buildCountries('taxCountries', 'metaTax');
+  buildCountries('customsCountries', 'metaCustoms');
+  renderRateBoard();
+  renderCountries();
+  renderTax();
+  renderCustoms();
+  renderQuickCheck();
+})();
+</script>
+</body>
+</html>
