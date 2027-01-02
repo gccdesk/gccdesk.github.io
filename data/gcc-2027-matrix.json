@@ -1292,5 +1292,72 @@
    "price_usd": 29,
    "url": "https://gccdesk.gumroad.com/l/gcc-real-estate-leasing-2027"
   }
+ ],
+ "bundles": [
+  {
+   "id": "B1",
+   "name": "Complete GCC 2027 Library: All 17 Editions",
+   "price_usd": 149,
+   "list_value_usd": 493,
+   "save_usd": 344,
+   "save_pct": 70,
+   "files": 64,
+   "editions": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "url": "https://gccdesk.gumroad.com/l/gcc-2027-complete-library"
+  },
+  {
+   "id": "B2",
+   "name": "Saudi & UAE Market Entry Core 2027: 6 Editions",
+   "price_usd": 79,
+   "list_value_usd": 164,
+   "save_usd": 85,
+   "save_pct": 52,
+   "files": 24,
+   "editions": [
+    "06",
+    "01",
+    "11",
+    "08",
+    "09",
+    "03"
+   ],
+   "url": "https://gccdesk.gumroad.com/l/gcc-saudi-uae-market-entry-core-2027"
+  },
+  {
+   "id": "B3",
+   "name": "GCC Tax, Customs & Legal Compliance 2027: 6 Editions",
+   "price_usd": 69,
+   "list_value_usd": 174,
+   "save_usd": 105,
+   "save_pct": 60,
+   "files": 18,
+   "editions": [
+    "07",
+    "10",
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "url": "https://gccdesk.gumroad.com/l/gcc-tax-customs-legal-compliance-2027"
+  }
  ]
 }

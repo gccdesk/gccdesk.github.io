@@ -949,6 +949,45 @@ a{color:inherit}
   *,*::before,*::after{transition:none !important;animation:none !important}
   html{scroll-behavior:auto}
 }
+
+/* ---------- Featured bundles ---------- */
+#bundles{scroll-margin-top:86px}
+.bundles{padding:62px 0 20px;background:linear-gradient(180deg,#FFFFFF 0%,#F5F8FF 100%)}
+.bd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.bd-card{position:relative;display:flex;flex-direction:column;background:linear-gradient(140deg,#070B1C 0%,#0F1433 55%,#1B1338 100%);color:#FFFFFF;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 60px rgba(11,20,55,.22);min-width:0}
+.bd-feature{grid-column:1 / -1;flex-direction:row;align-items:stretch}
+.bd-cover{position:relative;min-width:0}
+.bd-cover img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.bd-feature .bd-cover{flex:0 0 46%;max-width:600px;display:flex;align-items:center;background:#070B1C;padding:16px}
+.bd-feature .bd-cover img{border-radius:16px}
+.bd-flag{display:inline-block;align-self:flex-start;background:linear-gradient(120deg,#FDE68A,#F5C15A);color:#1A1205;font-family:var(--font-display);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:10px}
+.bd-body{display:flex;flex-direction:column;flex:1;min-width:0;padding:20px 20px 22px}
+.bd-feature .bd-body{padding:28px 30px}
+.bd-kicker{font-family:var(--font-display);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#F5C15A}
+.bd-name{font-family:var(--font-display);font-size:clamp(19px,1.8vw,25px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:8px 0 8px;color:#FFFFFF}
+.bd-desc{font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.78);margin:0 0 12px}
+.bd-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:6px}
+.bd-list li{position:relative;padding-left:17px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.86)}
+.bd-list li::before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;border-radius:50%;background:#F5C15A}
+.bd-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.12)}
+.bd-now{font-family:var(--font-display);font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1;background:linear-gradient(92deg,#FFF3C4,#F5C15A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bd-old{font-size:14px;font-weight:700;color:rgba(255,255,255,.55);text-decoration:line-through;text-decoration-color:#FDA4AF}
+.bd-save{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:#04231A;background:linear-gradient(120deg,#6EE7B7,#10B981);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.bd-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-family:var(--font-display);font-weight:800;font-size:14.5px;color:#1A1205;background:linear-gradient(120deg,#FDE68A,#F5C15A);padding:13px 18px;border-radius:12px;text-decoration:none;box-shadow:0 12px 26px rgba(245,193,90,.24);transition:transform .18s ease}
+.bd-cta:hover{transform:translateY(-1px)}
+.bd-note{margin:18px 0 0;font-size:14px;color:var(--slate)}
+.bd-note a{color:var(--cobalt);font-weight:700;text-decoration:none}
+.bd-note a:hover{text-decoration:underline}
+@media (max-width:1024px){
+  .bd-feature{flex-direction:column}
+  .bd-feature .bd-cover{flex:none;max-width:none}
+}
+@media (max-width:760px){
+  .bundles{padding:44px 0 12px}
+  .bd-grid{grid-template-columns:1fr}
+  .bd-feature .bd-body{padding:20px 20px 22px}
+  .bd-name{font-size:20px}
+}
 </style>
 </head>
 <body>
@@ -1049,6 +1088,77 @@ a{color:inherit}
           <span class="stat-label">Download · $0 Monthly</span>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED BUNDLES ===================== -->
+  <section class="bundles" id="bundles" aria-labelledby="bundleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Featured bundles · 2027</span>
+          <h2 class="sec-title" id="bundleTitle">Three bundles, <span class="grad-ink">one price, every file.</span></h2>
+        </div>
+        <p class="sec-note">Each bundle is one checkout. Every included edition arrives with its PDF guide, Excel workbook and CSV matrix in the same purchase. Bundles sit on Gumroad with the list value crossed out.</p>
+      </div>
+      <div class="bd-grid">
+        <article class="bd-card bd-feature" data-bundle="B1">
+          <div class="bd-cover">
+            <img src="assets/bundle-B1.png" width="1800" height="1200" alt="Complete GCC 2027 Library bundle cover: 17 editions, 64 files, $149 against a $493 list value" loading="lazy">
+          </div>
+          <div class="bd-body">
+            <span class="bd-flag">Best value · Save 70%</span>
+            <span class="bd-kicker">Bundle B1 · 17 editions · 64 files</span>
+            <h3 class="bd-name">Complete GCC 2027 Library: All 17 Editions</h3>
+            <p class="bd-desc">Every sourced edition for six Gulf markets in one purchase: setup and free zones, tax and VAT, customs, labor, data, tenders, healthcare, IP, agency and real estate.</p>
+            <ul class="bd-list">
+              <li>Entry, Free Zones, Visas, Banking, Labor, Corporate Tax, E-Invoice &amp; VAT, Customs</li>
+              <li>Procurement, Data Protection, Agency &amp; Franchise, IP, Healthcare, Real Estate</li>
+              <li>PDF guides, Excel workbooks and CSV matrices, 64 files in total</li>
+              <li>$493 if bought separately. You save $344 (70%).</li>
+            </ul>
+            <div class="bd-price"><span class="bd-now">$149</span><span class="bd-old">$493</span><span class="bd-save">Save $344 · 70%</span></div>
+            <a class="bd-cta" href="https://gccdesk.gumroad.com/l/gcc-2027-complete-library" target="_blank" rel="noopener">View the Library bundle <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="bd-card" data-bundle="B2">
+          <div class="bd-cover">
+            <img src="assets/bundle-B2.png" width="1800" height="1200" alt="Saudi and UAE Market Entry Core 2027 bundle cover: 6 editions, 24 files, $79 against a $164 list value" loading="lazy">
+          </div>
+          <div class="bd-body">
+            <span class="bd-flag">Save 52%</span>
+            <span class="bd-kicker">Bundle B2 · 6 editions · 24 files</span>
+            <h3 class="bd-name">Saudi &amp; UAE Market Entry Core 2027: 6 Editions</h3>
+            <p class="bd-desc">For a Saudi or UAE launch: choose the route, open the company and the bank account, secure the visa, hire the first team and write the first Arabic email.</p>
+            <ul class="bd-list">
+              <li>GCC Free Zones 2027, Entry Starter Kit, Banking &amp; Payments 2027</li>
+              <li>Visas &amp; Residency 2027, Labor Law &amp; Hiring 2027, Arabic-English Email Pack</li>
+              <li>$164 separately. You save $85 (52%).</li>
+            </ul>
+            <div class="bd-price"><span class="bd-now">$79</span><span class="bd-old">$164</span><span class="bd-save">Save $85 · 52%</span></div>
+            <a class="bd-cta" href="https://gccdesk.gumroad.com/l/gcc-saudi-uae-market-entry-core-2027" target="_blank" rel="noopener">View the Market Entry bundle <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="bd-card" data-bundle="B3">
+          <div class="bd-cover">
+            <img src="assets/bundle-B3.png" width="1800" height="1200" alt="GCC Tax, Customs and Legal Compliance 2027 bundle cover: 6 editions, 18 files, $69 against a $174 list value" loading="lazy">
+          </div>
+          <div class="bd-body">
+            <span class="bd-flag">Save 60%</span>
+            <span class="bd-kicker">Bundle B3 · 6 editions · 18 files</span>
+            <h3 class="bd-name">GCC Tax, Customs &amp; Legal Compliance 2027: 6 Editions</h3>
+            <p class="bd-desc">For the compliance desk: corporate tax and zakat, VAT and 2027 e-invoicing, customs and conformity, data protection, commercial agency and IP.</p>
+            <ul class="bd-list">
+              <li>E-Invoice &amp; VAT 2027, Corporate Tax &amp; Zakat 2027, Customs &amp; Import Compliance 2027</li>
+              <li>Data Protection &amp; Cybersecurity 2027, Commercial Agency &amp; Franchise 2027, IP &amp; Trademarks 2027</li>
+              <li>$174 separately. You save $105 (60%).</li>
+            </ul>
+            <div class="bd-price"><span class="bd-now">$69</span><span class="bd-old">$174</span><span class="bd-save">Save $105 · 60%</span></div>
+            <a class="bd-cta" href="https://gccdesk.gumroad.com/l/gcc-tax-customs-legal-compliance-2027" target="_blank" rel="noopener">View the Compliance bundle <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="bd-note">Not sure which one fits? <a href="readiness/">Run the free 60-second Readiness Check <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
@@ -1643,6 +1753,7 @@ a{color:inherit}
       </div>
       <nav class="foot-nav" aria-label="Footer">
         <a href="#products">Editions</a>
+        <a href="#bundles">Bundles</a>
         <a href="#why">Why GCC Desk</a>
         <a href="#faq">FAQ</a>
         <a href="calculator/">Free Calculator</a>

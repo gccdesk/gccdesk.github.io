@@ -207,6 +207,12 @@ General information only; not legal, tax or investment advice. Confirm with the 
 - No. 17 GCC Healthcare, Medical Devices & Pharma Regulatory 2027 ($29): https://gccdesk.gumroad.com/l/gcc-healthcare-medtech-pharma-2027
 - No. 18 GCC Real Estate, Commercial Leasing & Construction Contracts 2027 ($29): https://gccdesk.gumroad.com/l/gcc-real-estate-leasing-2027
 
+## Bundles (paid, sold on Gumroad)
+
+- B1 Complete GCC 2027 Library: All 17 Editions ($149; list value $493; 64 files; save 70%): https://gccdesk.gumroad.com/l/gcc-2027-complete-library
+- B2 Saudi & UAE Market Entry Core 2027: 6 Editions ($79; list value $164; 24 files; save 52%): https://gccdesk.gumroad.com/l/gcc-saudi-uae-market-entry-core-2027
+- B3 GCC Tax, Customs & Legal Compliance 2027: 6 Editions ($69; list value $174; 18 files; save 60%): https://gccdesk.gumroad.com/l/gcc-tax-customs-legal-compliance-2027
+
 ## Free tools
 
 - 2027 GCC 6-Market Entry and Regulatory Readiness Check: https://gccdesk.github.io/readiness/
