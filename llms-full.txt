@@ -1,0 +1,213 @@
+# GCC Desk: GCC 2027 Market Entry and Regulatory Matrix (full text)
+
+Source: https://gccdesk.github.io/data/gcc-2027-matrix.json
+Publisher: GCC Desk (https://gccdesk.github.io/)
+Reference date: 1 January 2027. Last updated: 2 January 2027.
+General information only; not legal, tax or investment advice. Confirm with the named authority before you act.
+
+## Saudi Arabia (SA)
+
+- VAT: 15%; registration: SAR 375,000 annual taxable supplies; e-invoicing: In force (Phase 2 integration waves); next deadline: ZATCA Wave 25 integration (ZATCA)
+- Corporate tax: 20% on the non-Saudi share; zakat 2.5% of the zakat base (Hijri year); WHT: 5% to 20% depending on payment type; DMTT 15% starts 1 Jan 2027 for in-scope MNE groups; FY2026 returns due 30 Apr 2027. [ZATCA]
+- Customs: duty 5% GCC common rate on CIF; SABER PCoC and SCoC; SFDA via Ghad and FASAH; single window: FASAH [ZATCA, SASO]
+- Banking: UBO threshold 25%; account opening: 1 to 2 business days after a complete file [SAMA]
+- Labor: Nitaqat wage weights rise: full count from SAR 5,000, half from SAR 4,000. EoSB half a month per year for the first 5 years. [MHRSD]
+- Data protection: Personal Data Protection Law (PDPL); breach notice: 72 hours to SDAIA; fines: SAR 5,000,000 per violation (up to SAR 10,000,000 on repeat) [SDAIA]
+- Procurement: portal Etimad; local content: 40% of the financial score for high-value non-supply contracts; bid bond: 1% to 2%; performance bond: 5%; New Government Tenders and Procurement Law in force 2 Jan 2027. [Etimad, LCGPA]
+- Real estate: Ejar (mandatory); VAT on commercial rent: 15%; Five-year rent freeze in Riyadh from 25 Sep 2025; RETT 5%. [REGA]
+- Healthcare: SFDA; GHAD; licensed Saudi Authorized Representative; Regulatory Guidance for Submissions V1.0 effective 1 Jan 2027; reliance route MDS-G30. [SFDA]
+- Agency: Only a 100% Saudi company may hold an agency; termination restriction from about 12 May 2027. [Ministry of Commerce]
+- IP: SAIP; trademark fee: SAR 6,500 per class to registration [SAIP]
+- Visas: Premium Residency; SAR 7,000,000 company ownership or SAR 4,000,000 property [Premium Residency Center]
+
+## United Arab Emirates (AE)
+
+- VAT: 5%; registration: AED 375,000 annual taxable supplies; e-invoicing: Phased mandate enacted; next deadline: Mandatory e-invoicing for revenue at or above AED 50,000,000 (Ministry of Finance, FTA)
+- Corporate tax: 9% above AED 375,000 (0% below); 0% on qualifying income of a Qualifying Free Zone Person; WHT: None; Register within 3 months of incorporation; late registration penalty AED 10,000. [FTA]
+- Customs: duty 5% on CIF; ECAS certificate or EQM licence; G-Mark for toys and low-voltage equipment; single window: Dubai Trade / Mirsal 2, emirate systems, ICP federal [MoIAT, Dubai Customs]
+- Banking: UBO threshold 25%; account opening: 3 business days for low-risk SME files (C 2/2026) [CBUAE]
+- Labor: Decree-Law 23 of 2026: maternity leave 60 days; sham-company fines AED 200,000 to 1,000,000. Emiratisation 2% a year for firms with 50+ staff. [MoHRE]
+- Data protection: Federal Decree-Law 45 of 2021; DIFC Law 5 of 2020; ADGM DP Regulations 2021; breach notice: Federal: period to be set by the executive regulations; ADGM: 72 hours; fines: DIFC up to USD 100,000 under Schedule 2; ADGM up to USD 28 million [Federal Authority for AI and Data, DIFC, ADGM]
+- Procurement: portal procurement.gov.ae; Dubai eSupply; Abu Dhabi Procurement Gate; local content: ADNOC ICV 30% (70/30 from 1 Nov 2026); Abu Dhabi ICV 40% of the score; bid bond: As set in the tender documents; performance bond: 5% up to AED 25m, 10% above AED 25m (contracts over AED 5m); ADNOC ICV Guidelines Rev 4.1 in force 1 Nov 2026. [MoIAT, ADNOC]
+- Real estate: Ejari (Dubai), Tawtheeq (Abu Dhabi); VAT on commercial rent: 5%; Dubai Law 31 of 2026: no claim on an unregistered lease; rent increase only at renewal within RERA index bands, 90 days' notice. [DLD, RERA]
+- Healthcare: Emirates Drug Establishment (EDE); Marketing authorisation via a UAE-licensed applicant; 45 working days; EDE took over 44 MOHAP services on 29 Dec 2025; certificate valid 5 years. [EDE]
+- Agency: Agency registration only for UAE nationals or companies at least 51% UAE-owned; early termination notice at least 1 year. [MoET]
+- IP: MoET; trademark fee: AED 750 publication + AED 5,000 registration per class (Cabinet Decision 102 of 2025) [MoET]
+- Visas: Golden Residence; AED 2,000,000 property or investment; AED 30,000 monthly salary [ICP]
+
+## Qatar (QA)
+
+- VAT: No VAT in force; registration: Not applicable; e-invoicing: Draft (Cabinet approved 6 May 2026); next deadline: No date published (GTA)
+- Corporate tax: 10% on Qatar-source income of foreign-owned entities and PEs; WHT: 5% on services, interest and royalties paid to non-residents; QFC 10%; QFZ 20-year holiday. TIN within 60 days. [GTA]
+- Customs: duty 5% on CIF; GSO standards; conformity certificate for some goods; Arabic or bilingual labelling; single window: Al Nadeeb [QGOSM, General Authority of Customs]
+- Banking: UBO threshold 20%; account opening: No statutory deadline [QCB]
+- Labor: MD 50 of 2026: monthly wages due on the 1st, transfer within 7 days; fines QAR 2,000 to 10,000. EoSB 3 weeks a year. [Ministry of Labour]
+- Data protection: Law 13 of 2016; breach notice: 72 hours to the NCSA; fines: QAR 5,000,000 for some violations; QFC up to USD 1,500,000 [NCSA]
+- Procurement: portal Monaqasat; local content: QICV certificate mandatory for government tenders from early 2027; bid bond: Up to 5%; performance bond: At least 10%; QICV postponed from July 2026; date to be announced. [Ministry of Finance]
+- Real estate: Mandatory registration (Law 8 of 2026; QR250 per unit); VAT on commercial rent: No VAT; Landlord registers within 2 months; no unilateral rent increase during the lease. [Ministry of Justice]
+- Healthcare: MOPH Pharmacy and Drug Control Department; IMD Committee approval for implantable devices; Qatari agent for medicines; Documents must be valid for at least six months from submission. [MOPH]
+- Agency: Commercial agency limited to Qatari nationals or 100% Qatari companies; Law 2 of 2016 covers exclusive distributors. [MoCI]
+- IP: MoCI; trademark fee: QAR 4,500 per class to registration [MoCI]
+- Visas: Property-linked residence; QAR 730,000 property value [Ministry of Interior]
+
+## Oman (OM)
+
+- VAT: 5%; registration: OMR 38,500 annual supplies; e-invoicing: Mandate enacted (Decision 189/2026); next deadline: E-invoicing for annual supplies above OMR 5,000,000 (Oman Tax Authority)
+- Corporate tax: 15% (3% for qualifying small enterprises); WHT: 10% on royalties, software, management fees and services paid to non-residents; Personal income tax from 1 Jan 2028 (Royal Decree 56/2025): 5% above OMR 42,000. [Oman Tax Authority]
+- Customs: duty 5% on CIF; DGSM conformity declaration with test report; single window: Bayan [DGSM, Oman Customs]
+- Banking: UBO threshold 25%; account opening: No statutory deadline [Central Bank of Oman]
+- Labor: Savings scheme for non-Omani workers starts 19 Jul 2027: employer pays 9% of basic wage to the Social Protection Fund. [Ministry of Labour]
+- Data protection: Personal Data Protection Law, Royal Decree 6/2022 (amended by RD 68/2026); breach notice: 72 hours to MTCIT; fines: OMR 100,000 to 500,000 for unlawful cross-border transfer [MTCIT]
+- Procurement: portal Esnad; local content: Local content plan with every bid; at least 10% ICV; bid bond: At least 1%; performance bond: 5% within 10 working days; PTLCA local content above OMR 3m; registration on Esnad. [PTLCA]
+- Real estate: Register within one month; VAT on commercial rent: 5% (confirm treatment with OTA); Rent cannot rise for three years from the start or last increase. [Municipality, MOHUP]
+- Healthcare: MOH DGPA&DC; Class C and D full registration; approved local agent and establishment; Circular 161 of 2025 and Circular 15 of 2026; MOCI agency certificate required. [Ministry of Health]
+- Agency: Omani national or a company at least 51% Omani-owned; non-renewal notice at least 3 months. [MoCIIP]
+- IP: MoCIIP; trademark fee: OMR 170 per class [MoCIIP]
+- Visas: Golden Residency; OMR 200,000 investment across seven routes [Royal Oman Police]
+
+## Bahrain (BH)
+
+- VAT: 10%; registration: BHD 37,500 annual supplies; e-invoicing: No mandate; next deadline: No date published (NBR)
+- Corporate tax: No general CIT today (0%); a 10% bill passed the Shura Council on 27 Dec 2026 and awaits royal ratification; WHT: None today; draft 5% on interest, royalties and services; Draft: 0% up to BHD 200,000, 10% above, expected from FY2027. [NBR]
+- Customs: duty 5% on CIF; BSMD regulated product list; GSO conformity certificates; single window: OFOQ [MOIC, BSMD]
+- Banking: UBO threshold 20%; account opening: No statutory clock; 7 to 15 working days reported [CBB]
+- Labor: WPS 2.0 individual-level enforcement; Bahrainisation target table by activity; parallel Bahrainisation fee BHD 500 per 2-year permit. [LMRA]
+- Data protection: Law 30 of 2018; breach notice: 72 hours to the PDPA; fines: Up to BHD 20,000; daily penalty up to BHD 1,000 or 2,000 [PDPA]
+- Procurement: portal eTendering (Tender Board); local content: 10% price preference for GCC products and Takaamul holders; bid bond: As set in the tender documents; performance bond: 10% for construction; 5% to 10% for goods and services; Law 30/2026 updated thresholds. [Tender Board]
+- Real estate: Register within one month; VAT on commercial rent: 10% standard rate; rental of land and buildings exempt subject to conditions; Rent increases capped at 5% residential and 7% commercial after two years. [SLRB]
+- Healthcare: NHRA; Medical Device Authorized Representative; Madar system; Circular 19 of 2026: Class IIa, IIb, III and IVD B, C, D by 30 Apr 2027; Class I and IVD A by 31 Jul 2027. [NHRA]
+- Agency: Bahraini national or a company at least 51% Bahraini-owned; an unregistered agency is not recognised. [MOIC]
+- IP: MOIC; trademark fee: BHD 650 per class to registration [MOIC]
+- Visas: Golden Residence; BHD 130,000 property or BHD 2,000 monthly salary [NPRA]
+
+## Kuwait (KW)
+
+- VAT: No VAT in force; registration: Not applicable; e-invoicing: No mandate; next deadline: Not announced (Ministry of Finance)
+- Corporate tax: 15% on the net taxable profit of foreign entities; 1% zakat for Kuwaiti shareholding companies; WHT: No withholding tax regime; Zakat declaration due 15 Apr 2027 for a 31 Dec year end. [Kuwait Tax Authority]
+- Customs: duty 5% on CIF; KUCAS (PAI): TER and TIR before shipment; single window: Kuwait Single Window [PAI]
+- Banking: UBO threshold 25%; account opening: No statutory clock; 3 to 6 weeks for foreign-owned companies [CBK]
+- Labor: KWPS launched 28 Sep 2026; at least 90% of the registered workforce must be paid through WPS. [PAM]
+- Data protection: No comprehensive PDPL; Electronic Transactions Law 20 of 2014; CITRA DPPR (Decision 26/2024) for licensees; NCSC Decision 2/2026; breach notice: Licensees notify CITRA; period reported as 24 to 72 hours, confirm with CITRA; fines: CITRA Law 37/2014: up to KD 20,000 and imprisonment; E-Transactions Law KD 5,000 to 20,000 [CITRA, NCSC]
+- Procurement: portal CAPT; local content: At least 30% of products from the Industrial Directory; SME margin 10%; bid bond: 1% to 5%; performance bond: At least 10%; Decree-Law 94/2026 bans local agents in public tenders. [CAPT]
+- Real estate: No general tenancy register; a notarised lease with an executive formula is enforceable; VAT on commercial rent: No VAT; Rent may be challenged once every five years, increase capped at 100% of current rent. [Ministry of Justice]
+- Healthcare: Ministry of Health (Drug and Medical Products Registration and Control Administration); Registration mandatory; Kuwaiti authorised representative with agent licence; Decision 387 of 2025: three review pathways (standard, fast track, abridged). [Ministry of Health]
+- Agency: Kuwaiti partner at least 51%; franchise and licence agreements fall under the agency law. [MOCI]
+- IP: MOCI; trademark fee: KWD 310 per class to registration [MOCI]
+- Visas: KDIPA investor residency; KWD 5,000,000 investment and KWD 1,000,000 paid-up capital [KDIPA]
+
+## 2027 priority checklist items by country
+
+### Saudi Arabia
+- [Company setup and entry route] MISA investment registration, then commercial registration, then sector licence. Foreign ownership depends on the activity: commercial with a Saudi partner needs SAR 26,666,667 minimum capital; 100% foreign commercial needs SAR 30,000,000 and presence in three markets. An RHQ licence carries 0% corporate tax for 30 years; Special Economic Zones 5% for 20 years. Date: MISA guide, 13th edition (2026). Authority: MISA, Ministry of Commerce.
+- [Corporate banking and payments] Account opening within 1 to 2 business days by rule; UBO threshold 25%. A bank may not require a deposit to open an account (rule 8). In practice expect 1 to 4 weeks; banks set their own minimum balance. Prepare the commercial registration, UBO declaration and source of funds. Date: In force. Authority: SAMA.
+- [Corporate tax and zakat] Corporate income tax 20% on the non-Saudi share; zakat 2.5%; DMTT 15% from 1 Jan 2027. Register with ZATCA for a TIN; VAT and withholding tax registrations are separate. WHT runs from 5% to 20% on outbound payments. FY2026 returns are due 30 April 2027. Date: 1 Jan 2027 (DMTT). Authority: ZATCA.
+- [VAT and e-invoicing] VAT 15%; ZATCA Wave 25 integration deadline 1 Feb 2027. Wave 25 covers VAT-registered taxpayers with VAT revenue above SAR 187,500 in 2022 to 2025. VAT registration is mandatory above SAR 375,000 of annual taxable supplies. Phase 2 adds a UUID, QR code and clearance. Date: 1 Feb 2027. Authority: ZATCA.
+- [Customs, conformity and imports] SABER PCoC and SCoC for each shipment; declare through FASAH 48 hours before arrival. GCC common duty 5% on CIF. Since 1 October 2025 the SCoC must be issued before the customs declaration. Food, drugs, devices and cosmetics go through SFDA via Ghad and FASAH. Date: In force since 1 Oct 2025. Authority: ZATCA, SASO (SABER).
+- [Labor law, WPS and nationalization] Nitaqat quotas tighten on 25 April 2027 as wage weights rise. From 25 April 2027 Saudi wages count fully from SAR 5,000 (half from SAR 4,000). Probation up to 180 days; notice 60 days for monthly-paid staff; EoSB half a month per year for the first 5 years; salaries paid through Mudad. Date: 25 Apr 2027. Authority: MHRSD, Qiwa, GOSI.
+- [Visas and residency] Premium Residency: SAR 7,000,000 company ownership or SAR 4,000,000 property. Unlimited Duration costs SAR 800,000 once; Limited Duration SAR 100,000 a year; the fee is due within 30 days of approval. Role-based products cost SAR 4,000 once. Date: Checked Dec 2026. Authority: Premium Residency Center.
+- [Data protection and cybersecurity] PDPL in force; notify SDAIA of a breach within 72 hours. The amended Implementing Regulation of 13 September 2026 applies. Fines up to SAR 5,000,000 per violation, doubled on repeat. Transfers need an adequate country, SCCs or another approved safeguard. Date: In force (regulation amended 13 Sep 2026). Authority: SDAIA, NDMO, NCA.
+- [Government procurement and local content] New Government Tenders and Procurement Law in force 2 Jan 2027; local content 40% of the score. Bid bond 1% to 2%; performance bond 5% within 15 working days; an Etimad supplier account is required. For non-supply contracts of SAR 25m and above, price is 60% and local content 40%. Date: 2 Jan 2027. Authority: Etimad, LCGPA, Ministry of Finance.
+- [Agency, distribution and franchise] Only a 100% Saudi company may hold an agency; register within 3 months. From about 12 May 2027 the Commercial Transactions Law (M/132) bars termination of an indefinite-term agency without the agent's fault. Franchise Law M/22 requires one year of trading in two outlets, waived for qualifying franchisors by Cabinet Decision 511/1447. Date: 12 May 2027. Authority: Ministry of Commerce.
+- [Trademarks, patents and IP] SAIP e-filing, one class per application; Madrid route since 8 Oct 2026. SAR 6,500 per class to registration; term 10 years from filing; renewal SAR 5,500 in the last year. Four new IP laws come into force around 26 May 2027. Date: 26 May 2027 (new IP laws). Authority: SAIP.
+- [Medical devices, pharma and healthcare] SFDA device registration through GHAD; a licensed Saudi Authorized Representative is required. Four risk classes (A to D). The Regulatory Guidance for Submissions V1.0 is effective 1 Jan 2027; the reliance route MDS-G30 accepts approvals from TGA, EU/EEA, FDA, Health Canada, PMDA and MHRA. Date: 1 Jan 2027. Authority: SFDA.
+- [Commercial lease, real estate and construction] Ejar registration is mandatory; Riyadh rent freeze for five years from 25 Sep 2025. An unregistered lease has no administrative or judicial effect (Council of Ministers Resolution 292). VAT 15% on commercial rent; 5% Real Estate Transaction Tax on sales. Date: In force. Authority: REGA, Ejar, ZATCA.
+
+### United Arab Emirates
+- [Company setup and entry route] Mainland licence or a free zone: IFZA, RAKEZ, DMCC, SHAMS, DAFZ, ADGM or DIFC. Free zones allow 100% foreign ownership. Published starting points: RAKEZ AED 6,000 instant licence, IFZA from AED 12,900 a year, DMCC AED 35,484, ADGM about USD 5,800 in the first year. Date: Rates checked Dec 2026. Authority: Free zone authorities, DET.
+- [Corporate banking and payments] SME account opening within 3 business days for low-risk files. Regulation C 2/2026: a delay beyond 2 weeks needs a valid reason and a rejection must be given in writing. Banks set minimum balances, for example AED 25,000 average. UBO threshold 25%. Date: C 2/2026. Authority: CBUAE.
+- [Corporate tax and zakat] 9% corporate tax above AED 375,000; register within 3 months of incorporation. 0% on the first AED 375,000. A Qualifying Free Zone Person keeps 0% on qualifying income. No withholding tax on dividends, interest, royalties or services. Late registration penalty AED 10,000. Date: Register within 3 months of incorporation. Authority: FTA, Ministry of Finance.
+- [VAT and e-invoicing] VAT 5%; mandatory e-invoicing starts 1 Jan 2027 above AED 50,000,000 revenue. Below AED 50,000,000: appoint an Accredited Service Provider by 31 March 2027 and go live by 1 July 2027. Government entities by 1 October 2027. VAT registration above AED 375,000. Date: 1 Jan 2027 / 1 Jul 2027. Authority: Ministry of Finance, FTA.
+- [Customs, conformity and imports] MoIAT ECAS certificate or EQM licence; G-Mark for toys and low-voltage equipment. Duty 5% on CIF. Register a trade licence and a Dubai Customs business code. Documents reach the customs office within 14 days, with AED 50 per day of delay. Date: In force. Authority: MoIAT, Dubai Customs, Federal Customs Authority.
+- [Labor law, WPS and nationalization] Emiratisation 2% a year for firms with 50+ staff; Decree-Law 23 of 2026 from 1 Jan 2027. A shortfall costs AED 10,000 a month per Emirati (AED 120,000 a year). From 1 Jan 2027 maternity leave is 60 days and sham-company fines run from AED 200,000 to 1,000,000. EoSB is 21 days a year for 5 years, then 30 days. Date: 1 Jan 2027. Authority: MoHRE.
+- [Visas and residency] Golden Residence: 10 years for AED 2,000,000 property or AED 30,000 monthly salary. The u.ae page lists 5 years for real estate investment. Fee AED 100 application plus AED 1,000 issuance. Green Residence and work residence are cheaper annual routes. Date: Checked Dec 2026. Authority: ICP.
+- [Data protection and cybersecurity] Federal PDPL in force; DIFC and ADGM apply their own laws. The federal executive regulations and penalty schedule are still pending. DIFC fines run to USD 100,000; ADGM fines to USD 28 million. Health data must be stored in the UAE. A new federal AI and data authority took over in June 2026. Date: Executive regulations pending. Authority: Federal Authority for AI and Data, DIFC, ADGM.
+- [Government procurement and local content] ADNOC ICV 70/30 from 1 Nov 2026; Abu Dhabi gives ICV 40% of the score. Performance bond 5% up to AED 25m and 10% above AED 25m for contracts over AED 5m. The Federal Supplier Register is free with UAE PASS. Date: 1 Nov 2026. Authority: ADNOC, MoIAT, Ministry of Finance.
+- [Agency, distribution and franchise] Agency registration only for UAE nationals or companies at least 51% UAE-owned. Apply on the MoET platform; the Ministry decides within 10 working days. Early termination needs at least one year of notice (Article 10(1)). There is no dedicated federal franchise law. Date: In force. Authority: MoET.
+- [Trademarks, patents and IP] MoET e-filing, multi-class allowed; Madrid route since 28 Dec 2021. Cabinet Decision 102 of 2025: publication AED 750 and registration AED 5,000 per class; one-day expedited examination AED 2,250; 50% discount for SMEs. Date: In force. Authority: MoET.
+- [Medical devices, pharma and healthcare] Emirates Drug Establishment marketing authorisation; 45 working days. A foreign manufacturer cannot hold the authorisation: a UAE-licensed medical warehouse, local manufacturer or marketing office applies. Certificate valid 5 years; an import permit for each shipment. Date: EDE took over 44 MOHAP services on 29 Dec 2025. Authority: Emirates Drug Establishment (EDE).
+- [Commercial lease, real estate and construction] Dubai: Ejari registration is mandatory; no claim on an unregistered lease (Law 31 of 2026). Rent may change only at renewal, within the RERA index bands, with 90 days' written notice. VAT 5% on commercial rent and sales; Dubai transfer fee 4%. Abu Dhabi uses Tawtheeq. Date: Law 31 of 2026. Authority: DLD, RERA.
+
+### Qatar
+- [Company setup and entry route] QFC or QFZ: two 100% foreign ownership routes. QFC: USD 500 application plus USD 5,000 a year licence, 10% corporate tax on the foreign share. QFZ: QAR 300 application plus QAR 5,000 a year, 20-year tax holiday. A registered office or lease is required. Date: QFZ fees amended 9 Dec 2025. Authority: QFC Authority, QFZ.
+- [Corporate banking and payments] No statutory clock: banks set their own timelines. A branch visit by all owners and signatories is usually required; 2 to 8+ weeks after a complete file. UBO threshold 20%. Date: Checked Dec 2026. Authority: QCB.
+- [Corporate tax and zakat] 10% on Qatar-source income of foreign-owned entities; TIN within 60 days. QFC 10%; QFZ 20-year holiday. No VAT. WHT 5% on services, interest and royalties paid to non-residents, filed by the 15th of the following month. Date: TIN within 60 days of CR or first income. Authority: GTA, Dhareeba.
+- [VAT and e-invoicing] No VAT in force; the e-invoicing law is still a draft. The Cabinet approved a draft e-invoicing law on 6 May 2026; no start date was published as of 30 December 2026. Monitor the GTA and the Official Gazette. Date: Draft, no date. Authority: GTA.
+- [Customs, conformity and imports] Import licence limited to Qatari nationals or the Qatari partner; Al Nadeeb single window. Duty 5% on CIF; GSO standards; Arabic or bilingual labelling; keep records for 5 years. A customs code from the General Authority of Customs is required. Date: In force. Authority: QGOSM, General Authority of Customs.
+- [Labor law, WPS and nationalization] WPS wages due on the 1st of each month (MD 50 of 2026); Law 12 of 2024 quotas. Wages transfer within 7 days of the 1st; fines QAR 2,000 to 10,000. EoSB 3 weeks a year; probation up to 6 months; notice 1 month in the first 2 years, then 2 months. Date: From 9 Sep 2026. Authority: Ministry of Labour.
+- [Visas and residency] Property-linked residence: QAR 730,000 property value. QAR 3,650,000 for permanent-card-style privileges. Work permit QAR 100 a year, residence QAR 300 a year; late renewal QAR 10 a day up to QAR 6,000. Date: Checked Dec 2026. Authority: Ministry of Interior.
+- [Data protection and cybersecurity] Law 13 of 2016; notify NCSA of a breach within 72 hours. Fines up to QAR 5,000,000 for some violations; special-category data needs a permit; QCB cloud rules localise sensitive financial data. Date: In force. Authority: NCSA.
+- [Government procurement and local content] QICV certificate mandatory for government tenders from early 2027. Bid bond up to 5%; performance bond at least 10%; classification on Monaqasat (QAR 200 per activity) is a precondition to bid. The QICV dates were postponed from July 2026. Date: Early 2027 (date to be announced). Authority: Ministry of Finance, Monaqasat.
+- [Agency, distribution and franchise] Commercial agency limited to Qatari nationals or 100% Qatari companies. Register with the Commercial Agents Department; exclusive distributors are covered by Law 2 of 2016. There is no dedicated franchise law. Date: In force. Authority: MoCI.
+- [Trademarks, patents and IP] MoCI filing, one class per application; Madrid since 3 Aug 2024. QAR 4,500 per class to registration; term 10 years; a foreign applicant needs an agent entered in the trademark agents register. Date: In force. Authority: MoCI Intellectual Property.
+- [Medical devices, pharma and healthcare] MOPH PDCD route: implantable devices need IMD Committee approval before shipping. A Qatari pharmaceutical agent is mandatory for medicines; the Marketing Authorisation Holder and manufacturing sites must be approved first; documents must be valid for at least six months from submission. Date: In force. Authority: MOPH, Pharmacy and Drug Control Department.
+- [Commercial lease, real estate and construction] Lease registration QR250 per unit (Law 8 of 2026); the landlord registers within 2 months. No unilateral rent increase during the lease. No VAT. Registration is a precondition to rely on the lease before official bodies. Date: Law 8 of 2026 (3 Sep 2026). Authority: Ministry of Justice, MoCI.
+
+### Oman
+- [Company setup and entry route] Sohar Freezone or Duqm SEZ via OPAZ, or an onshore limited liability company. Both zones allow 100% foreign ownership. Duqm offers up to 30 years of tax exemption and a new commercial registration at OMR 1,000. Standard corporate tax is 15% (3% for qualifying small enterprises). Date: Checked Dec 2026. Authority: OPAZ.
+- [Corporate banking and payments] No statutory deadline; 2 to 8+ weeks after a complete file. Foreign-owned and multi-layer structures take longer. Banks set a minimum balance, for example OMR 200 daily at Bank Muscat. UBO threshold 25%. Date: Checked Dec 2026. Authority: Central Bank of Oman.
+- [Corporate tax and zakat] 15% corporate tax (3% for qualifying small enterprises); tax card required. The tax card number must appear on contracts and invoices. WHT 10% on royalties, software, management fees and services paid to non-residents. A personal income tax takes effect 1 Jan 2028, so prepare payroll in 2027. Date: 1 Jan 2028 (personal income tax). Authority: Oman Tax Authority.
+- [VAT and e-invoicing] VAT 5%; e-invoicing mandatory 1 Apr 2027 for supplies above OMR 5,000,000. All other VAT-registered taxpayers follow on 1 October 2027 (Decision 189/2026). VAT registration above OMR 38,500 of annual supplies. Date: 1 Apr 2027 / 1 Oct 2027. Authority: Oman Tax Authority.
+- [Customs, conformity and imports] DGSM conformity; Bayan single window. Duty 5% on CIF; the importer must be registered with MoCIIP and be a member of the Oman Chamber of Commerce and Industry. Pre-arrival declaration is supported. Date: In force. Authority: DGSM, Oman Customs.
+- [Labor law, WPS and nationalization] Omanisation ratios; savings scheme for non-Omani staff starts 19 July 2027. From 19 July 2027 the employer pays 9% of the basic wage to the Social Protection Fund, replacing EoSB accrual for service after that date. Work permit fees are cut 30% when the ratio is met (MD 602 of 2025). Date: 19 Jul 2027. Authority: Ministry of Labour, Social Protection Fund.
+- [Visas and residency] Golden Residency: OMR 200,000 investment across seven routes. 10 years, renewable while the qualifying investment is held: property in an Integrated Tourism Complex, company stake, bonds, listed shares or a five-year deposit. Date: Checked Dec 2026. Authority: Royal Oman Police.
+- [Data protection and cybersecurity] PDPL in force; notify MTCIT of a breach within 72 hours. The transition period ended 5 February 2026. Royal Decree 68/2026 replaced the fine tiers; unlawful cross-border transfer carries OMR 100,000 to 500,000. Date: Full enforcement since 5 Feb 2026. Authority: MTCIT.
+- [Government procurement and local content] Local content plan with every bid; at least 10% ICV in government contracts. Bid security at least 1%; performance bond 5% within 10 working days (20 for foreign contractors). Register on Esnad with the Omanisation and tax certificates. Date: In force. Authority: PTLCA, Esnad.
+- [Agency, distribution and franchise] Omani national or a company at least 51% Omani-owned; non-renewal notice at least 3 months. The contract is authenticated by the Oman Chamber of Commerce and Industry. Without notice the agency is treated as renewed for the same term. Date: In force. Authority: MoCIIP.
+- [Trademarks, patents and IP] MoCIIP e-filing through gov.om; OMR 170 per class. OMR 170 covers submission, publication and registration; term 10 years, renewable. IP disputes go to the Court of Investment and Commerce since 1 October 2025. Date: In force. Authority: MoCIIP.
+- [Medical devices, pharma and healthcare] MOH DGPA&DC: Class C and D devices need full registration; a local agent is required. A MOCI commercial agency certificate and an approved local establishment are prerequisites. High-risk devices must be registered for clearance. Date: Circular 161 of 2025, Circular 15 of 2026. Authority: Ministry of Health.
+- [Commercial lease, real estate and construction] Register the tenancy within one month; rent cannot rise for three years. An unregistered tenancy cannot be relied on before official bodies and a fine of three times the fee applies. VAT 5% (residential rent exempt). Date: RD 12/2025. Authority: Municipality, MOHUP.
+
+### Bahrain
+- [Company setup and entry route] Onshore company via Sijilat: 100% foreign ownership in about 95% of activities. Commercial registration BD 50 plus BD 100 a year for the first three activities. A commercial address is required and work permits run through LMRA. Date: Checked Dec 2026. Authority: MOIC, Bahrain EDB.
+- [Corporate banking and payments] Account under formation is available once the final CR is applied for. KYC must complete within 6 months; typical timeline 7 to 15 working days; UBO threshold 20%; banks set minimum balances such as BHD 500 average. Date: CBB Rulebook FC-1.1.13. Authority: Central Bank of Bahrain.
+- [Corporate tax and zakat] No general corporate income tax today; a 10% bill awaits royal ratification. The bill passed the Shura Council on 27 December 2026: 0% up to BHD 200,000 and 10% above, expected from FY2027, with a 5% WHT on interest, royalties and services. DMTT 15% already applies to in-scope MNE groups. Date: FY2027 if ratified. Authority: NBR.
+- [VAT and e-invoicing] VAT 10%; no e-invoicing mandate. The NBR has published no e-invoicing regulation, format or start date. VAT registration is mandatory above BHD 37,500 of annual supplies. Date: No mandate as of 30 Dec 2026. Authority: NBR.
+- [Customs, conformity and imports] BSMD conformity list; OFOQ single window. Duty 5% on CIF. GSO conformity certificates for vehicles, tyres, motorcycles and EVs; GCC type examination for electrical appliances and toys; one working day for TMD-regulated goods. Date: In force. Authority: MOIC, BSMD.
+- [Labor law, WPS and nationalization] WPS 2.0 individual-level enforcement; Bahrainisation targets by activity. Employers below target pay the Parallel Bahrainisation fee (BHD 500 per two-year permit for some activities). Expatriate EoSB is paid monthly to the Social Insurance Organisation. Date: In force 2026. Authority: LMRA, SIO.
+- [Visas and residency] Golden Residence: BHD 130,000 property or BHD 2,000 monthly salary. 10 years, renewable. BHD 5 application plus BHD 300 issuance on approval; processing about 5 working days. Date: Checked Dec 2026. Authority: NPRA.
+- [Data protection and cybersecurity] PDPL in force; notify the PDPA of a breach within 72 hours. Transfers only to adequate countries or with authorisation. Penalties up to BHD 20,000 and daily penalties up to BHD 1,000 or 2,000. Date: In force. Authority: PDPA.
+- [Government procurement and local content] 10% price preference for GCC products and Takaamul holders. Performance bond 10% for construction and 5% to 10% for goods and services. Register on the eTendering system (about 3 working days); Law 30/2026 updated thresholds. Date: Law 30/2026. Authority: Tender Board.
+- [Agency, distribution and franchise] Bahraini national or a company at least 51% Bahraini-owned; an unregistered agency is not recognised. Entry in the Commercial Agencies Register is mandatory and no suit may be brought on an unregistered agency (Article 13). There is no specific franchise law. Date: In force. Authority: MOIC.
+- [Trademarks, patents and IP] MOIC e-filing; BHD 650 per class to registration. Term 10 years from filing; Madrid member since 2005; Arabic translation and an apostilled power of attorney. Date: In force. Authority: MOIC.
+- [Medical devices, pharma and healthcare] NHRA mandatory device registration deadlines: 30 April 2027 and 31 July 2027. Circular 19 of 2026: Class IIa, IIb, III devices and IVD B, C, D by 30 April 2027; Class I devices and IVD A by 31 July 2027. A licence is valid 3 years. Date: 30 Apr 2027 / 31 Jul 2027. Authority: NHRA.
+- [Commercial lease, real estate and construction] Register the lease within one month; increases capped at 5% (residential) or 7% (commercial). No increase before two years from the start or last increase, with three months' written notice. VAT 10% standard rate; sale and rental of land and buildings are exempt subject to conditions. Date: In force. Authority: SLRB, Municipality.
+
+### Kuwait
+- [Company setup and entry route] KDIPA investment licence: up to 100% foreign ownership outside the negative list. KWD 300 application plus KWD 150 investment licence; KDIPA decides within 30 working days, then you register with MOCI. Outside KDIPA, a Kuwaiti partner holding at least 51% is still the rule. Date: Decision 182 of 2022 fees. Authority: KDIPA.
+- [Corporate banking and payments] No statutory clock; 3 to 6 weeks for foreign-owned companies. An appointment at the business account opening unit is required. Banks set opening balances of KWD 250 to KWD 2,000. UBO threshold 25%. Date: Checked Dec 2026. Authority: Central Bank of Kuwait.
+- [Corporate tax and zakat] 15% on the profit of foreign entities; 1% zakat for Kuwaiti shareholding companies. Register with the Ministry of Finance for a tax card. DMTT applies to in-scope MNE groups. The zakat declaration for a 31 December year end is due 15 April 2027. Date: 15 Apr 2027 (zakat declaration). Authority: Kuwait Tax Authority, Ministry of Finance.
+- [VAT and e-invoicing] No VAT and no e-invoicing mandate. No Ministry of Finance e-invoicing instrument or announcement was found as of 30 December 2026. Date: Not announced. Authority: Ministry of Finance.
+- [Customs, conformity and imports] KUCAS (PAI): TER and TIR before shipment; only local agents may clear. Duty 5% on CIF. The importer must be a Kuwaiti national or a Kuwait-registered broker. PAI clearance certificate based on a valid Technical Inspection Report (since 1 May 2020). Date: In force. Authority: Public Authority for Industry (PAI).
+- [Labor law, WPS and nationalization] KWPS launched 28 Sep 2026; 90% of staff must be paid through WPS. PAM rule from October 2026: non-compliance restricts work permits and government contracts. Notice 3 months for monthly-paid staff; EoSB 15 days a year for the first 5 years. Date: Oct 2026. Authority: PAM, Central Bank of Kuwait.
+- [Visas and residency] KDIPA investor residency: KWD 5,000,000 investment and KWD 1,000,000 paid-up capital. Up to 15 years for investors licensed by KDIPA under Resolution 651 of 2026. Date: Resolution 651 of 2026. Authority: KDIPA, PAM.
+- [Data protection and cybersecurity] No general data protection law; the CITRA DPPR applies to telecom licensees. NCSC Decision 2/2026: storing or processing sensitive data outside Kuwait needs explicit NCSC approval. Cybercrime penalties run up to 3 years and a fine. Date: Decision 2/2026 (Apr 2026). Authority: CITRA, NCSC.
+- [Government procurement and local content] At least 30% of products from the Industrial Directory; SME margin 10%. Bid bond 1% to 5%; performance bond at least 10%; CAPT registration. Decree-Law 94/2026 bans local agents in public tenders. Date: Decree-Law 94/2026 (27 Dec 2026). Authority: CAPT.
+- [Agency, distribution and franchise] Kuwaiti partner at least 51%; franchise and licence agreements fall under the agency law. An agency may not be terminated without the agent's breach, otherwise the principal compensates damage and any contrary clause is void (Article 9). Date: In force. Authority: MOCI.
+- [Trademarks, patents and IP] National filing only: Kuwait is not in the Madrid Protocol. KWD 310 per class to registration; one class per application; power of attorney legalised through the Kuwaiti consulate. Date: In force. Authority: MOCI.
+- [Medical devices, pharma and healthcare] Every device must be registered with the MOH Administration (Decision 387 of 2025). A Kuwaiti authorised representative holding an agent licence and a store licence is required; only registered products may be released and circulated. Date: Decision 387 of 2025. Authority: Ministry of Health.
+- [Commercial lease, real estate and construction] No general tenancy register; a notarised lease with an executive formula is enforceable. Rent may be challenged once every five years, with any increase capped at 100% of the current rent. No VAT. Date: Decree-Law 95 of 2024. Authority: Ministry of Justice.
+
+## Editions (paid, sold on Gumroad)
+
+- No. 01 GCC Entry Starter Kit ($29): https://gccdesk.gumroad.com/l/gcc-entry-starter-kit
+- No. 02 Korea-GCC Export Documents Pack ($49): https://gccdesk.gumroad.com/l/gcc-export-documents-pack
+- No. 03 Arabic-English Email & Phrase Pack ($19): https://gccdesk.gumroad.com/l/gcc-ar-en-email-phrase-pack
+- No. 04 GCC 2027 Exhibitions & Tender Calendar ($19): https://gccdesk.gumroad.com/l/gcc-2027-exhibitions-tender-calendar
+- No. 06 GCC Free Zones 2027 ($29): https://gccdesk.gumroad.com/l/gcc-free-zones-guide-2027
+- No. 07 GCC E-Invoice & VAT 2027 ($29): https://gccdesk.gumroad.com/l/gcc-e-invoicing-vat-2027
+- No. 08 GCC Visas & Residency 2027 ($29): https://gccdesk.gumroad.com/l/gcc-visas-residency-2027
+- No. 09 GCC Labor Law & Hiring 2027 ($29): https://gccdesk.gumroad.com/l/gcc-labor-law-hiring-2027
+- No. 10 GCC Corporate Tax & Zakat 2027 ($29): https://gccdesk.gumroad.com/l/gcc-corporate-tax-zakat-2027
+- No. 11 GCC Banking & Payments 2027 ($29): https://gccdesk.gumroad.com/l/gcc-banking-payments-2027
+- No. 12 GCC Customs & Import Compliance 2027 ($29): https://gccdesk.gumroad.com/l/gcc-customs-import-compliance-2027
+- No. 13 GCC Government Procurement & Local Content 2027 ($29): https://gccdesk.gumroad.com/l/gcc-government-procurement-2027
+- No. 14 GCC Data Protection & Cybersecurity 2027 ($29): https://gccdesk.gumroad.com/l/gcc-data-protection-cybersecurity-2027
+- No. 15 GCC Commercial Agency, Distribution & Franchise 2027 ($29): https://gccdesk.gumroad.com/l/gcc-commercial-agency-franchise-2027
+- No. 16 GCC IP, Trademarks, Patents & Brand Protection 2027 ($29): https://gccdesk.gumroad.com/l/gcc-ip-trademarks-patents-2027
+- No. 17 GCC Healthcare, Medical Devices & Pharma Regulatory 2027 ($29): https://gccdesk.gumroad.com/l/gcc-healthcare-medtech-pharma-2027
+- No. 18 GCC Real Estate, Commercial Leasing & Construction Contracts 2027 ($29): https://gccdesk.gumroad.com/l/gcc-real-estate-leasing-2027
+
+## Free tools
+
+- 2027 GCC 6-Market Entry and Regulatory Readiness Check: https://gccdesk.github.io/readiness/
+- VAT, corporate tax and customs duty calculators: https://gccdesk.github.io/calculator/
