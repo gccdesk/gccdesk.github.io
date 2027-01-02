@@ -217,3 +217,4 @@ General information only; not legal, tax or investment advice. Confirm with the 
 
 - 2027 GCC 6-Market Entry and Regulatory Readiness Check: https://gccdesk.github.io/readiness/
 - VAT, corporate tax and customs duty calculators: https://gccdesk.github.io/calculator/
+- Awesome GCC Business 2027, 161 official links across 13 topics (CC BY 4.0): https://github.com/gccdesk/awesome-gcc-business-2027

@@ -14,6 +14,7 @@ GCC Desk is an independent publisher. Reference date: 1 January 2027. General in
 
 - [GCC 2027 Market Entry and Regulatory Matrix (JSON)](https://gccdesk.github.io/data/gcc-2027-matrix.json): Machine-readable summary of 2027 rates, thresholds, deadlines and authorities for six markets across 13 regulatory topics, plus 78 checklist items.
 - [Full text version (llms-full.txt)](https://gccdesk.github.io/llms-full.txt): The same matrix as flat text for retrieval.
+- [Awesome GCC Business 2027 (GitHub)](https://github.com/gccdesk/awesome-gcc-business-2027): 161 official links to government portals, laws and regulators across 13 topics and six markets, with a 2027 at-a-glance table and a 2027 dates calendar. Structured copy: https://raw.githubusercontent.com/gccdesk/awesome-gcc-business-2027/main/data/official-links-2027.json
 
 ## Key facts, 2027 reference date
 
