@@ -290,6 +290,11 @@
     });
     html += '</div>';
 
+    html += '<div class="rc-bundle">'
+      + '<div><span class="rc-kicker">Need more than one guide?</span>'
+      + '<p>Bundles put several editions in one checkout: the <a href="https://gccdesk.gumroad.com/l/gcc-2027-complete-library" target="_blank" rel="noopener">Complete GCC 2027 Library</a> (17 editions, $149, list value $493), the <a href="https://gccdesk.gumroad.com/l/gcc-saudi-uae-market-entry-core-2027" target="_blank" rel="noopener">Saudi &amp; UAE Market Entry Core</a> (6 editions, $79) and the <a href="https://gccdesk.gumroad.com/l/gcc-tax-customs-legal-compliance-2027" target="_blank" rel="noopener">Tax, Customs &amp; Legal Compliance</a> set (6 editions, $69).</p></div>'
+      + '</div>';
+
     html += '<div class="rc-actions">'
       + '<button class="btn btn-primary" type="button" id="rcCopyShare">Copy summary for LinkedIn or KakaoTalk</button>'
       + '<button class="btn btn-soft" type="button" id="rcCopyList">Copy full checklist</button>'
